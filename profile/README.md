@@ -444,13 +444,13 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 | 85 | 胱氨酸贮积症 · 小胱宝 CystiPal（罕见病 #21） | 🔵 v0.1.0 | [cystinosis-workbench](https://github.com/xyb-openharness-dsh-plugins/cystinosis-workbench) | CTNS/LCL-eGFR双轨/q6h半胱胺/角膜结晶/Fanconi；DSH 已装机 |
 | 86 | 家族性腺瘤性息肉病 · 小息宝 FapPal（罕见病 #27） | 🔵 v0.1.0 | [fap-workbench](https://github.com/xyb-openharness-dsh-plugins/fap-workbench) | APC/分部位息肉/Spigelman/IPAA储袋/硬纤维瘤；DSH 已装机 |
 | 87 | 脆性 X 综合征 · 小脆宝 FragxPal（罕见病 #29） | 🔵 v0.1.0 | [fragile-x-workbench](https://github.com/xyb-openharness-dsh-plugins/fragile-x-workbench) | FMR1 CGG/Vineland-ABC-C/感统过载/IEP 家长代记；DSH 已装机 |
-| Leber 先天性黑矇 · 小明眸宝 LcaPal（罕见病 #43） | 🔵 v0.1.0 | [lca-workbench](https://github.com/xyb-openharness-dsh-plugins/lca-workbench) | RPE65-CEP290/FST-MLMT/Luxturna/揉眼征家长代记；DSH 已装机 |
-| 早产儿视网膜病 · 小早瞳宝 RopPal（罕见病 #71） | 🔵 v0.1.0 | [rop-workbench](https://github.com/xyb-openharness-dsh-plugins/rop-workbench) | PMA矫正月龄/ICROP3/抗VEGF复发窗/低视力；DSH 已装机 |
-| Rett 综合征 · 小蕾宝 RettPal（罕见病 #72） | 🔵 v0.1.0 | [rett-workbench](https://github.com/xyb-openharness-dsh-plugins/rett-workbench) | MECP2/手部-呼吸-癫痫分轨/曲非奈肽/眼动AAC；DSH 已装机 |
-| 恶性肠梗阻 · 小通宝 MboPal（**并发症线**·CX-005） | 🔵 v0.1.0 | [malignant-bowel-obstruction-workbench](https://github.com/xyb-openharness-dsh-plugins/malignant-bowel-obstruction-workbench) | 绞窄急诊红旗/NG-PEG引流/三联打卡/TPN与SEMS；DSH 已装机 |
-| 原发性生长激素缺乏症 · 小苗宝 PghdPal（罕见病 #64） | 🔵 v0.1.0 | [pghd-workbench](https://github.com/xyb-openharness-dsh-plugins/pghd-workbench) | 双药激发/rhGH轮换/GV-IGF1靶窗/骨龄与多轴；DSH 已装机 |
-| 原发性 IGF-1 缺乏症 · 小素宝 IgfPal（罕见病 #65） | 🔵 v0.1.0 | [igf1d-workbench](https://github.com/xyb-openharness-dsh-plugins/igf1d-workbench) | GHR-STAT5B/替卡生餐后20分防低血糖/GV追赶；DSH 已装机 |
-| 88 | 儿童中枢神经系统肿瘤 · 小童脑宝 PedCnsPal（NCCN #61） | 🔵 v0.1.0 | [pediatric-cns-workbench](https://github.com/xyb-openharness-dsh-plugins/pediatric-cns-workbench) | WNT/SHH/G3/G4、RAPNO 面积与质子/耳毒性双轨；DSH 已装机 |
+| 88 | Leber 先天性黑矇 · 小明眸宝 LcaPal（罕见病 #43） | 🔵 v0.1.0 | [lca-workbench](https://github.com/xyb-openharness-dsh-plugins/lca-workbench) | RPE65-CEP290/FST-MLMT/Luxturna/揉眼征家长代记；DSH 已装机 |
+| 89 | 早产儿视网膜病 · 小早瞳宝 RopPal（罕见病 #71） | 🔵 v0.1.0 | [rop-workbench](https://github.com/xyb-openharness-dsh-plugins/rop-workbench) | PMA矫正月龄/ICROP3/抗VEGF复发窗/低视力；DSH 已装机 |
+| 90 | Rett 综合征 · 小蕾宝 RettPal（罕见病 #72） | 🔵 v0.1.0 | [rett-workbench](https://github.com/xyb-openharness-dsh-plugins/rett-workbench) | MECP2/手部-呼吸-癫痫分轨/曲非奈肽/眼动AAC；DSH 已装机 |
+| 91 | 恶性肠梗阻 · 小通宝 MboPal（**并发症线**·CX-005） | 🔵 v0.1.0 | [malignant-bowel-obstruction-workbench](https://github.com/xyb-openharness-dsh-plugins/malignant-bowel-obstruction-workbench) | 绞窄急诊红旗/NG-PEG引流/三联打卡/TPN与SEMS；DSH 已装机 |
+| 92 | 原发性生长激素缺乏症 · 小苗宝 PghdPal（罕见病 #64） | 🔵 v0.1.0 | [pghd-workbench](https://github.com/xyb-openharness-dsh-plugins/pghd-workbench) | 双药激发/rhGH轮换/GV-IGF1靶窗/骨龄与多轴；DSH 已装机 |
+| 93 | 原发性 IGF-1 缺乏症 · 小素宝 IgfPal（罕见病 #65） | 🔵 v0.1.0 | [igf1d-workbench](https://github.com/xyb-openharness-dsh-plugins/igf1d-workbench) | GHR-STAT5B/替卡生餐后20分防低血糖/GV追赶；DSH 已装机 |
+| 94 | 儿童中枢神经系统肿瘤 · 小童脑宝 PedCnsPal（NCCN #61） | 🔵 v0.1.0 | [pediatric-cns-workbench](https://github.com/xyb-openharness-dsh-plugins/pediatric-cns-workbench) | WNT/SHH/G3/G4、RAPNO 面积与质子/耳毒性双轨；DSH 已装机 |
 | 89 | 儿童霍奇金淋巴瘤 · 小童霍宝 PedHlPal（NCCN #64） | 🔵 v0.1.0 | [pediatric-hodgkin-workbench](https://github.com/xyb-openharness-dsh-plugins/pediatric-hodgkin-workbench) | Ann Arbor 分期、Deauville 5 分法离散散点与远期心肺随访；DSH 已装机 |
 | 90 | 儿童成熟 B 细胞淋巴瘤 · 小童淋宝 PedBcellPal（NCCN #65） | 🔵 v0.1.0 | [pediatric-b-cell-workbench](https://github.com/xyb-openharness-dsh-plugins/pediatric-b-cell-workbench) | IPNHLSS/FAB-LMB、TLS 防线与 HD-MTX 药代监测；DSH 已装机 |
 | 91 | 腱鞘巨细胞瘤 / PVNS · 小腱宝 TgctPal（罕见病 #77） | 🔵 v0.1.0 | [tgct-workbench](https://github.com/xyb-openharness-dsh-plugins/tgct-workbench) | MRI TVS/ROM/PRO 与 CSF1R 抑制剂胆汁淤积性肝毒性防线；DSH 已装机 |
@@ -520,6 +520,12 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 | 155 | 华氏巨球蛋白血症 · 小华宝 WaldPal（NCCN #31 / 罕见病 #85） | 🔵 v0.1.0 | [waldenstrom-workbench](https://github.com/xyb-openharness-dsh-plugins/waldenstrom-workbench) | MYD88/CXCR4/IgM 黏滞度与一图秀；已发布 |
 | 156 | West 综合征 / 婴儿癫痫痉挛综合征 · 小痉宝 WestPal（罕见病 #86） | 🔵 v0.1.1 | [west-syndrome-workbench](https://github.com/xyb-openharness-dsh-plugins/west-syndrome-workbench) | 已发布 |
 | 157 | 肾母细胞瘤 · 小肾宝 WilmsPal（NCCN #62） | 🔵 v0.1.0 | [wilms-tumor-workbench](https://github.com/xyb-openharness-dsh-plugins/wilms-tumor-workbench) | 已发布 |
+| 158 | 肿瘤溶解综合征 · 小溶护宝 TlsPal（**并发症线**·CX-014A） | 🔵 v0.1.0 | [tls-workbench](https://github.com/xyb-openharness-dsh-plugins/tls-workbench) | 高钾/少尿红旗＋拉布立酶 G6PD 绝对禁忌/Cairo-Bishop 原文；DSH 已装机 |
+| 159 | 免疫治疗不良反应 irAE · 小免护宝 IraePal（**并发症线**·CX-014B） | 🔵 v0.1.0 | [irae-workbench](https://github.com/xyb-openharness-dsh-plugins/irae-workbench) | 3M 三联征红旗＋激素禁骤停/四器官监控与免疫抑制泳道；DSH 已装机 |
+| 160 | 恶性高钙血症 · 小钙护宝 CalciPal（**并发症线**·CX-014C） | 🔵 v0.1.0 | [hypercalcemia-workbench](https://github.com/xyb-openharness-dsh-plugins/hypercalcemia-workbench) | 校正钙 >3.5 危象红旗＋未水化禁利尿剂及 ONJ 口腔核查；DSH 已装机 |
+| 161 | 心包填塞 / 恶性心包积液 · 小心包宝 TampoPal（**并发症线**·CX-014D） | 🔵 v0.1.0 | [cardiac-tamponade-workbench](https://github.com/xyb-openharness-dsh-plugins/cardiac-tamponade-workbench) | Beck 三联征红旗＋引流管防滑脱及首次减压禁超速防 PDS；DSH 已装机 |
+| 162 | 严重过敏与输注反应 · 小输护宝 InfusPal（**并发症线**·CX-014E） | 🔵 v0.1.0 | [infusion-reaction-workbench](https://github.com/xyb-openharness-dsh-plugins/infusion-reaction-workbench) | 喉头水肿红旗＋CTCAE 3–4 级禁盲目再挑战/四联预处理与 12 步脱敏；DSH 已装机 |
+| 163 | 癫痫持续状态 · 小定惊宝 SeizurePal（**并发症线**·CX-014F） | 🔵 v0.1.0 | [status-epilepticus-workbench](https://github.com/xyb-openharness-dsh-plugins/status-epilepticus-workbench) | ≥5 分钟急救红旗＋禁撬牙塞物及酶诱导 ASM 交互提示；DSH 已装机 |
 | — | 其余待覆盖病种 + 并发症线 | ⬜ **招募认领中**（全量待开发清单见 [DEVELOPMENT-PROGRESS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/docs/DEVELOPMENT-PROGRESS.md) 与 BACKLOG） | — | 提交一个更新一次（同步更新进度文档、BACKLOG 与本表） |
 
 > 🔥 **优先招募榜 12 项已全部认领（截至 2026-10-25）**：[BACKLOG §〇 优先招募榜](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜) 按「帮扶人群规模 · 信息差 · 危重与时间压力」三维挑选的 12 个目标已在 10-21 → 10-25 全部有主。当前最缺的是**已开工工作台的 🩺 医学核对与 👤 患者访谈补位**，以及尚未启动病种的新认领（W2 其余血液肿瘤、W4 皮肤/胸腺、R2/R3 大部分仍 ⬜）。缺什么角色（👤 患者家属 / 🩺 临床 / 💻 开发 / 📝 内容 / 🤝 病友组织 / 👨‍👩‍👧 患儿家长）与第一步能做什么，见 [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md)。

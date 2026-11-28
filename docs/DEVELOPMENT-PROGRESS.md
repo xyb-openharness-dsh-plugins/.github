@@ -93,3 +93,10 @@
 ### 并发实例在途（勿重复认领）
 - `monogenic-obesity-workbench`（#159）、`pphn-workbench`（#160）、`epithelioid-sarcoma-workbench`（#165）、`ppgl-workbench`（#166）、`imt-workbench`（#167）、`gctb-workbench`（#168）、`polycythemia-vera-workbench`（#173）、`myelofibrosis-workbench`（#174）、`gorlin-workbench`（#145）、`progeria-workbench`（#146）。
 - 本轮补齐交付：`malignant-bowel-obstruction-workbench`（CX-005 · 小通宝 MboPal · #175 已关闭）、`pghd-workbench`（罕见病 #64 · 小苗宝 PghdPal · #157 已关闭）、`igf1d-workbench`（罕见病 #65 · 小素宝 IgfPal · #158 已关闭）。
+- **CX-014 肿瘤急症 6 项工作台交付（2026-11-29 · 6 路 Swarm 并发交付 `v0.1.0` + DSH 已装机）**：
+  - **CX-014A 肿瘤溶解综合征（TLS）**：`tls-workbench` `v0.1.0`（小溶护宝 TlsPal · Issue `#189` 已关闭 · `v0.1.0` Release · DSH 已装机）
+  - **CX-014B 免疫检查点抑制剂相关不良反应（irAE）**：`irae-workbench` `v0.1.0`（小免护宝 IraePal · Issue `#190` 已关闭 · `v0.1.0` Release · DSH 已装机）
+  - **CX-014C 恶性高钙血症**：`hypercalcemia-workbench` `v0.1.0`（小钙护宝 CalciPal · Issue `#191` 已关闭 · `v0.1.0` Release · DSH 已装机）
+  - **CX-014D 心包填塞 / 恶性心包积液**：`cardiac-tamponade-workbench` `v0.1.0`（小心包宝 TampoPal · Issue `#192` 已关闭 · `v0.1.0` Release · DSH 已装机）
+  - **CX-014E 严重过敏与输注反应（IRR）**：`infusion-reaction-workbench` `v0.1.0`（小输护宝 InfusPal · Issue `#193` 已关闭 · `v0.1.0` Release · DSH 已装机）
+  - **CX-014F 癫痫持续状态（SE）**：`status-epilepticus-workbench` `v0.1.0`（小定惊宝 SeizurePal · Issue `#194` 已关闭 · `v0.1.0` Release · DSH 已装机）
