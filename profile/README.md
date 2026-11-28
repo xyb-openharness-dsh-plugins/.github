@@ -425,7 +425,7 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 | 66 | 甲状旁腺功能减退症 | 🔵 v0.1.0 | [hypoparathyroidism-workbench](https://github.com/xyb-openharness-dsh-plugins/hypoparathyroidism-workbench) |  |
 | 67 | CIDP（慢性炎性脱髓鞘性多发性神经病） | 🔵 v0.2.0 | [cidp-workbench](https://github.com/xyb-openharness-dsh-plugins/cidp-workbench) |  |
 | 68 | TRAPS（肿瘤坏死因子受体相关周期性综合征） | 🔵 v0.2.0 | [traps-workbench](https://github.com/xyb-openharness-dsh-plugins/traps-workbench) | 占位名待用户追认 |
-| 69 | 消化道出血（**并发症线**试点·CX-001） | 🔵 v0.2.0-rc.4 | [gastrointestinal-bleeding-workbench](https://github.com/xyb-openharness-dsh-plugins/gastrointestinal-bleeding-workbench) | 识别需立即求助的表现＋就诊摘要；不诊断不分级 |
+| 69 | 消化道出血（**并发症线**试点·CX-001） | 🔵 v0.2.0 | [gastrointestinal-bleeding-workbench](https://github.com/xyb-openharness-dsh-plugins/gastrointestinal-bleeding-workbench) | 急症五步闭环样板（提前备院＋30秒急诊接手卡＋4组8项3D翻卡＋一图秀泳道）；DSH 已装机 |
 | 70 | 发热性中性粒细胞减少（**并发症线**·CX-006）· 小粒护宝 FnPal | 🔵 v0.1.0 | [fn-workbench](https://github.com/xyb-openharness-dsh-plugins/fn-workbench) | 1h 抗菌黄金窗＋禁肛温红线/MASCC 要素/G-CSF 泳道；DSH 已装机 |
 | 71 | 脓毒症/严重感染风险（**并发症线**·CX-003）· 小清源宝 SepsisPal | 🔵 v0.1.0 | [sepsis-workbench](https://github.com/xyb-openharness-dsh-plugins/sepsis-workbench) | SSC Hour-1 Bundle 黄金窗＋禁冲管红线/qSOFA/血乳酸泳道；DSH 已装机 |
 | 72 | 急性肾损伤（**并发症线**·CX-008）· 小护肾宝 AkiPal | 🔵 v0.1.0 | [aki-workbench](https://github.com/xyb-openharness-dsh-plugins/aki-workbench) | 禁 NSAIDs＋限钾防高钾双红线/KDIGO 要素/SCr-eGFR-尿量；DSH 已装机 |
