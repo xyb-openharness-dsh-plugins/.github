@@ -100,3 +100,5 @@
   - **CX-014D 心包填塞 / 恶性心包积液**：`cardiac-tamponade-workbench` `v0.1.0`（小心包宝 TampoPal · Issue `#192` 已关闭 · `v0.1.0` Release · DSH 已装机）
   - **CX-014E 严重过敏与输注反应（IRR）**：`infusion-reaction-workbench` `v0.1.0`（小输护宝 InfusPal · Issue `#193` 已关闭 · `v0.1.0` Release · DSH 已装机）
   - **CX-014F 癫痫持续状态（SE）**：`status-epilepticus-workbench` `v0.1.0`（小定惊宝 SeizurePal · Issue `#194` 已关闭 · `v0.1.0` Release · DSH 已装机）
+- **罕见病 #83 Von Hippel-Lindau 综合征（VHL）**：`vhl-workbench` `v0.1.0`（小荷宝 VHLPal · 模式 B M1–M7 续建交付 · Issue `#66` 已关闭 · `v0.1.0` Release · 已写入 DSH `package.json` 并装机）
+- **结节性硬化症（TSC）**：`xfb-workbench`（`@xyb-community/tsc-workbench`）`v0.1.0`（小结硬宝 TscPal · 占位空仓激活交付 · Issue `#195` 已关闭 · `v0.1.0` Release · 已写入 DSH `package.json` 并装机）

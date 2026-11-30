@@ -474,7 +474,7 @@
 | 72 | Rett 综合征 | 423 | T2 · 🔵 [rett-workbench](https://github.com/xyb-openharness-dsh-plugins/rett-workbench) v0.1.0（小蕾宝 RettPal · M3–M7 续建交付 · DSH 已装机，[Issue #126](https://github.com/xyb-openharness-dsh-plugins/.github/issues/126)） | 👨‍👩‍👧🤝📝 补位 |
 | 74 | 全身型幼年特发性关节炎 | 436 | T2 · 🔵 [sjia-workbench](https://github.com/xyb-openharness-dsh-plugins/sjia-workbench) v0.1.0（小幼宝 SjiaPal · M0–M7 交付 · DSH 已装机，[Issue #152](https://github.com/xyb-openharness-dsh-plugins/.github/issues/152)） | 72 条快照 / 4 组 8 项指标 / Ravelli 2016 MAS 预警与 sJIA-LD 筛查 / 一图秀 | 👨‍👩‍👧🤝📝 补位 |
 | 78 | 地中海贫血（重型） | 466 | T1 | ✅ 已认领（2026-10-25，[Issue #34](https://github.com/xyb-openharness-dsh-plugins/.github/issues/34)；[thalassemia-workbench](https://github.com/xyb-openharness-dsh-plugins/thalassemia-workbench) 空仓占位，待开工） | 👨‍👩‍👧🤝📝🩺 |
-| 83 | Von Hippel-Lindau 综合征 | 494 | T2 | 🔥 优先招募 | 👨‍👩‍👧🤝📝🩺 |
+| 83 | Von Hippel-Lindau 综合征 | 494 | T2 · 🔵 [vhl-workbench](https://github.com/xyb-openharness-dsh-plugins/vhl-workbench) v0.1.0（小荷宝 VHLPal · M1–M7 续建交付 · DSH 已装机，[Issue #66](https://github.com/xyb-openharness-dsh-plugins/.github/issues/66)） | 👨‍👩‍👧🤝📝🩺 |
 | 86 | West 综合征/婴儿癫痫痉挛综合征 | 509 | T2 · 🔵 [west-syndrome-workbench](https://github.com/xyb-openharness-dsh-plugins/west-syndrome-workbench) v0.1.1（小痉宝 WestPal · M0–M7 深度重构交付 · DSH 已装机，[Issue #155](https://github.com/xyb-openharness-dsh-plugins/.github/issues/155)） | 35 条快照 / 4 组 8 项指标 / BASED 评分与 ACTH-VGB 安全防线 / 一图秀 | 👨‍👩‍👧🤝📝 补位 |
 
 ### 2.4 罕见病小计
@@ -496,7 +496,7 @@
 | 去重后需独立设计的单元 | **123**（57 个癌种 + 66 个罕见病；T3 挂靠与 R1 挂靠不建仓） |
 | 其中需要走满配 T0 的 | **15**（每个家族 / 每种形态一个样板） |
 | 当前已启动 | **38 个工作台**（28 个癌种线 + 9 个罕见病 + 1 个跨病种心理支持）；远端 `*-workbench` 仓 **37 个**（2026-10-25 实查 `gh repo list`，其中发作性睡病、重型地中海贫血 2 个为空仓占位待开工），胆道癌 1 个仅本地脚手架 |
-| 计数口径 | 只统计病种/病线工作台；`xfb-workbench`（空占位）与 `find-museum`、`dsh-workbuddy-xdpool` 等站点/工具仓不计入 |
+| 计数口径 | 只统计病种/病线工作台；`xfb-workbench` 已于 2026-11-30 激活交付 `@xyb-community/tsc-workbench`（结节性硬化症 TSC · 小结硬宝 TscPal · `v0.1.0` · DSH 已装机，[Issue #195](https://github.com/xyb-openharness-dsh-plugins/.github/issues/195)），`find-museum`、`dsh-workbuddy-xdpool` 等站点/工具仓不计入 |
 
 ---
 

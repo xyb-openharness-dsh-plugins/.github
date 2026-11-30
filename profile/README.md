@@ -399,8 +399,8 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 | 40 | 肢端肥大症 · 小肢宝 LimbPal | 🔵 v0.2.8 | [acromegaly-workbench](https://github.com/xyb-openharness-dsh-plugins/acromegaly-workbench) | R2 样板 |
 | 41 | 软骨发育不全 | 🔵 v0.2.3 | [achondroplasia-workbench](https://github.com/xyb-openharness-dsh-plugins/achondroplasia-workbench) |  |
 | 42 | 神经纤维瘤病 · 小纤宝 FibroPal | 🔵 v0.1.20 | [neurofibromatosis-workbench](https://github.com/xyb-openharness-dsh-plugins/neurofibromatosis-workbench) |  |
-| 43 | VHL 综合征 | 🔵 v0.1.0 | [vhl-workbench](https://github.com/xyb-openharness-dsh-plugins/vhl-workbench) |  |
-| 44 | 结节性硬化（TSC）相关 / TSC 观察池 | ⚪ — | [xfb-workbench](https://github.com/xyb-openharness-dsh-plugins/xfb-workbench) | 占位空仓（仅 LICENSE），待认领 |
+| 43 | VHL 综合征 · 小荷宝 VHLPal（罕见病 #83） | 🔵 v0.1.0 | [vhl-workbench](https://github.com/xyb-openharness-dsh-plugins/vhl-workbench) | 术前先查 MN·NMN 禁 β 先行＋肾肿瘤 3 cm 核对与贝组替凡致畸双红线/年度多器官筛查；DSH 已装机 |
+| 44 | 结节性硬化症（TSC）· 小结硬宝 TscPal | 🔵 v0.1.0 | [xfb-workbench](https://github.com/xyb-openharness-dsh-plugins/xfb-workbench) | 肾 AML 出血与婴儿痉挛急症＋mTOR 抑制剂谷浓度/CYP3A4/活疫苗/避孕双红线；DSH 已装机 |
 | 45 | ANCA 相关血管炎 · 小脉宝 VasPal | 🔵 v0.2.13 | [anca-vasculitis-workbench](https://github.com/xyb-openharness-dsh-plugins/anca-vasculitis-workbench) |  |
 | 46 | 大动脉炎（Takayasu） | 🔵 v0.3.7 | [takayasu-workbench](https://github.com/xyb-openharness-dsh-plugins/takayasu-workbench) |  |
 | 47 | 巨细胞动脉炎（GCA） | 🔵 v0.1.1 | [gca-workbench](https://github.com/xyb-openharness-dsh-plugins/gca-workbench) |  |
