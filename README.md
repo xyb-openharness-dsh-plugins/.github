@@ -19,6 +19,7 @@
 - `CONTRIBUTING-WORKBENCH.md` —— 工作台四条贡献路径、闸口与 PR 自检
 - `PROJECTS.md` —— **项目画廊**：全部病种工作台的原型首页截图与能力说明（对外展示入口，链接指向 Issue）
 - `BACKLOG.md` / `ROADMAP.md` / `PROGRAM-PLAN.md` —— 目标池、路线图与规模化开发总纲
+- `docs/rare-diseases-207.md` —— **中国官方罕见病目录全表（第一批 121 + 第二批 86 = 207 种，14 专科统计）**
 - `docs/DEVELOPMENT-PROGRESS.md` —— **全局开发进度与待开发清单**（按全新净起盘 / 既有孵化仓续建分类，提交一个更新一次）
 - `docs/complication-registry.md` —— **并发症线登记册**（`CX-001`..`CX-014` 去重闸门）
 - `assets/projects/` —— 画廊截图

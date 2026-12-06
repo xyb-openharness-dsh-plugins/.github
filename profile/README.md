@@ -53,7 +53,7 @@
 <h2 align="center"><b>项目宣言</b></h2>
 <p align="left">
 
-  <b>✦ 通过与 DSH Desktop 的紧密协作，我们致力于为 NCCN Guidelines® 病种目录（67 个条目）与《86 个罕见病病种诊疗指南（2025 年版）》覆盖的患者群体打造“开箱即用、自带全程病情管理体系”的新一代 AI Agent 能力，帮助患者整理病程资料、追踪指标并做好就诊准备。</b><br /><br />
+  <b>✦ 通过与 DSH Desktop 的紧密协作，我们致力于为 NCCN Guidelines® 病种目录（67 个条目）与中国官方罕见病目录共 **207 种**（《第一批罕见病目录》2018 年 121 种 +《第二批罕见病目录》2023 年 86 种）覆盖的患者群体打造“开箱即用、自带全程病情管理体系”的新一代 AI Agent 能力，帮助患者整理病程资料、追踪指标并做好就诊准备。</b><br /><br />
 
   <b>◆ 我们相信，技术的价值不只是提高效率，而是让每一个患者都能获得更好的信息、更多的选择与更有尊严的照护体验。</b><br /><br />
 
@@ -349,9 +349,9 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 
 ## 患者工作台路线图（开发目标与招募）
 
-我们正在为一个个具体病种建设「本机优先」的患者工作台（病程整理 · 指标追踪 · 就诊准备，不静默上传患者数据，调用外部模型或服务时需明确说明发送内容）。目标池参照 **NCCN Guidelines® 病种目录（67 个条目）** 与 **《86 个罕见病病种诊疗指南（2025 年版）》**（合计 **153 项**），聚焦让患者能自主管理、医生可快速复盘和协作。
+我们正在为一个个具体病种建设「本机优先」的患者工作台（病程整理 · 指标追踪 · 就诊准备，不静默上传患者数据，调用外部模型或服务时需明确说明发送内容）。目标池参照 **NCCN Guidelines® 病种目录（67 个条目）** 与 **中国官方罕见病目录共 207 种（第一批 121 种 + 第二批 86 种）**（合计 **274 项**），聚焦让患者能自主管理、医生可快速复盘和协作。
 
-**153 个目标不是 153 次全流程**：按 `T0 家族样板 / T1 标准 / T2 模板化 / T3 挂靠 / T4 观察池` 分级，按波次推进，每波结束留 1–2 周回流窗口把经验沉淀进脚手架。详见 [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md)。
+**274 个目标不是 274 次全流程**：按 `T0 家族样板 / T1 标准 / T2 模板化 / T3 挂靠 / T4 观察池` 分级，按波次推进，每波结束留 1–2 周回流窗口把经验沉淀进脚手架。详见 [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md)。
 
 **157 个工作台仓**（截至 2026-11-28：**全部 public**，其中 **153 个已有版本代码**、**97 个已发布 GitHub Release**、**4 个空仓/占位仓**；版本取自各仓 `VERSION` / `package.json` 实读）：
 
@@ -530,6 +530,21 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 
 > 🔥 **优先招募榜 12 项已全部认领（截至 2026-10-25）**：[BACKLOG §〇 优先招募榜](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜) 按「帮扶人群规模 · 信息差 · 危重与时间压力」三维挑选的 12 个目标已在 10-21 → 10-25 全部有主。当前最缺的是**已开工工作台的 🩺 医学核对与 👤 患者访谈补位**，以及尚未启动病种的新认领（W2 其余血液肿瘤、W4 皮肤/胸腺、R2/R3 大部分仍 ⬜）。缺什么角色（👤 患者家属 / 🩺 临床 / 💻 开发 / 📝 内容 / 🤝 病友组织 / 👨‍👩‍👧 患儿家长）与第一步能做什么，见 [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md)。
 >
+### 第一批罕见病目录（2018 年 · 121 种）扩容与后续开发邀约
+
+中国官方《第一批罕见病目录》（121 种）与《第二批罕见病目录》（86 种）合并后共 **207 种**，覆盖 **14 个主要专科/疾病系统**。核对既有仓库，第一批中已有 5 项由既有工作台直接覆盖，**净增 116 项全新待开发工作台**（均走模式 A · 全新净起盘）：
+
+| 主要所属专科/疾病系统 | 第一批（2018） | 第二批（2023） | 合计（种） | 占比 |
+| --- | ---: | ---: | ---: | ---: |
+| **内分泌与遗传代谢病** | 44 | 8 | 52 | 25.1% |
+| **神经系统与神经肌肉疾病** | 23 | 10 | 33 | 15.9% |
+| **血液与造血系统疾病** | 11 | 12 | 23 | 11.1% |
+| **肿瘤与罕见实体瘤** | 1 | 18 | 19 | 9.2% |
+| **风湿免疫与自身炎症性疾病** | 8 | 9 | 17 | 8.2% |
+| 其余 9 个专科/系统合计 | 34 | 29 | 63 | 30.4% |
+
+> 📋 **完整 207 种全表与 116 项净增待开发邀约清单**：见 [docs/rare-diseases-207.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/docs/rare-diseases-207.md)、[BACKLOG.md §2.5](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#25-第一批罕见病目录2018-年--121-种5-项已覆盖--116-项待认领) 与 [DEVELOPMENT-PROGRESS.md 第五类](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/docs/DEVELOPMENT-PROGRESS.md)。
+
 > 🤝 **诚邀加入**：无论你是开发者、临床/研究者、病友组织志愿者还是写作者，都可以认领一个病种或一个模块。四种投入档位（整仓 / 模块 / 内容访谈 / 脚手架）见 **[CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)**，从 Issue 模板开始。**不需要写代码也能贡献**——一次真实经历访谈、一份就诊问题清单都在缺。所有工作台只做信息整理，不做诊断建议。
 >
 > 🔓 **仓库可见性**（2026-11-19 起）：**157 个工作台仓已全部 public**（原 8 个 private：traps / testicular / hypoparathyroidism / neuroblastoma / gca / hs / gpp / psc，已于 2026-11-19 转为公开）。外部贡献者可直接浏览代码与原型；协作仍走 Issue 认领与评审。**每个项目的公开展示页（原型首页截图 + 能力说明）在 [PROJECTS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROJECTS.md)**，外部贡献者的协作方式：**Issue 层认领与评审不需要任何权限**，需要写代码时再由维护者逐人最小授权（见 [CONTRIBUTING §10.3](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)）。
@@ -549,7 +564,7 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 - **患者工作台脚手架**：[xyb-workbench-starter](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter)
 - **患者工作台路线图与病种认领**：[ROADMAP.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/ROADMAP.md)
 - **规模化开发总纲**（分层分级 / 波次 / 七道质量锁）：[PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md)
-- **153 项目标池分层表、招募对象与认领状态**：[BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md)（含 [§〇 优先招募榜](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜)）
+- **274 项目标池分层表（67 NCCN + 207 罕见病）、招募对象与认领状态**：[BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md)（含 [§〇 优先招募榜](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜)）
 - **脚手架迭代与经验回流**：[SCAFFOLD-ITERATION.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/SCAFFOLD-ITERATION.md)
 - **贡献手册（四条路径 / 闸口 / PR 自检）**：[CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)
 - **贡献流程**：见下方 [贡献指南](#贡献指南)

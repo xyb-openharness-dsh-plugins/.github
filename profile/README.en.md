@@ -53,7 +53,7 @@
 <h2 align="center"><b>Project Manifesto</b></h2>
 <p align="left">
 
-  <b>✦ Working closely with DSH Desktop, we're building out-of-the-box AI agent workbenches for the 67 cancer types in the NCCN Guidelines® catalog and the 86 rare diseases in the 2025 Rare Disease Diagnosis & Treatment Guidelines—helping patients organize medical records, track biomarkers, and walk into every appointment prepared.</b><br /><br />
+  <b>✦ Working closely with DSH Desktop, we're building out-of-the-box AI agent workbenches for the 67 cancer types in the NCCN Guidelines® catalog and the 207 official rare diseases in China’s 1st & 2nd National Rare Disease Catalogs (121 + 86)—helping patients organize medical records, track biomarkers, and walk into every appointment prepared.</b><br /><br />
 
   <b>◆ Technology matters most not when it merely saves time, but when it gives every patient clearer information, better choices, and more dignified care.</b><br /><br />
 
@@ -350,9 +350,9 @@ In addition to the existing "Disease Track," starting 2026-11-19 workbenches are
 
 ## Patient Workbench Roadmap (Goals and Recruiting)
 
-We are building "local-first" patient workbenches disease by disease (record organization · biomarker tracking · visit preparation; no silent patient data uploads, and any external model/service call must clearly disclose what is sent). The target pool references the **NCCN Guidelines® disease catalog (67 entries)** and the **Compendium of 86 Rare Disease Diagnosis & Treatment Guidelines (2025 Edition)** (**153 items** total), focused on empowering patient self-management and rapid clinician review.
+We are building "local-first" patient workbenches disease by disease (record organization · biomarker tracking · visit preparation; no silent patient data uploads, and any external model/service call must clearly disclose what is sent). The target pool references the **NCCN Guidelines® disease catalog (67 entries)** and China’s **National Rare Disease Catalogs (207 diseases: Batch 1 121 + Batch 2 86)** (**274 items** total), focused on empowering patient self-management and rapid clinician review.
 
-**153 targets do not mean 153 full from-scratch builds**: tiered by `T0 Family Template / T1 Standard / T2 Templated / T3 Attached / T4 Watchlist` and executed in waves, with a 1–2 week backflow window after each wave to distill lessons into the scaffold. See [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md).
+**274 targets do not mean 274 full from-scratch builds**: tiered by `T0 Family Template / T1 Standard / T2 Templated / T3 Attached / T4 Watchlist` and executed in waves, with a 1–2 week backflow window after each wave to distill lessons into the scaffold. See [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md).
 
 **157 workbench repositories** (as of 2026-11-28: **all public**, of which **153 have versioned code**, **97 have published GitHub Releases**, and **4 are empty/placeholder repos**; versions read directly from each repo's `VERSION` / `package.json`):
 
@@ -538,7 +538,7 @@ We are building "local-first" patient workbenches disease by disease (record org
 - **Patient Workbench Scaffold**: [xyb-workbench-starter](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter)
 - **Patient Workbench Roadmap & Disease Claims**: [ROADMAP.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/ROADMAP.md)
 - **Scale-Up Program Plan** (tiers / waves / seven quality locks): [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md)
-- **153-Target Pool Tier Table, Recruiting Targets & Claim Status**: [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) (including [§〇 Priority Recruiting List](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜))
+- **274-Target Pool Tier Table (67 NCCN + 207 Rare Diseases), Recruiting Targets & Claim Status**: [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) (including [§〇 Priority Recruiting List](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜))
 - **Scaffold Iteration & Experience Backflow**: [SCAFFOLD-ITERATION.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/SCAFFOLD-ITERATION.md)
 - **Contributor Handbook (4 paths / gates / PR checklist)**: [CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)
 - **Contribution Workflow**: See [Contributing](#contributing) below

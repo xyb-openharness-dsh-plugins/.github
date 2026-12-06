@@ -1,8 +1,8 @@
 # 目标池分层表（Backlog）
 
 > 与 [PROGRAM-PLAN.md](PROGRAM-PLAN.md) 配套使用。本表是**唯一的目标池权威位置**，进度以各仓库 `VERSION` 与 `docs/DEV-PLAN.md` 为准。
-> 目标池来源：① NCCN Guidelines® Treatment by Cancer Type 目录（2025–2026，67 个条目）②《86 个罕见病病种诊疗指南（2025 年版）》目录（86 种）。
-> 更新日期：2026-11-21。
+> 目标池来源：① NCCN Guidelines® Treatment by Cancer Type 目录（2025–2026，67 个条目）② 中国官方罕见病目录共 **207 种**（《第一批罕见病目录》2018 年 121 种 +《第二批罕见病目录》2023 年 86 种 /《86 个罕见病病种诊疗指南（2025 年版）》）。
+> 更新日期：2026-12-06。
 >
 > **想参与但不知道从哪下手 → 直接看 [§〇 优先招募榜](#〇现在最缺人优先招募榜)**：按紧迫度挑了 12 个目标，每项写明"为什么急、缺什么人、第一步能做什么"，附一键认领链接。
 > **不知道 ⬜ 到底是缺谁 → 看 [图例 · 招募对象](#招募对象角色代码)**：每个条目的「招募对象」列用角色代码写明缺哪种人，大部分病种最先缺的不是开发。
@@ -121,7 +121,7 @@
 
 ## ⬜⬜ 剩余待领取全量速查（Visitor 版 · 2026-11-21）
 
-> 一口气看完全部还能领什么。总池 **153 项 = 67 NCCN + 86 罕见病**，另有三条**跨病种模块线**（TOP10 慢病 / 并发症 / 急症）。下表为 2026-11-21 快照；认领状态以本文件各段原行为准。领取前对照 [§〇 优先招募榜](#〇现在最缺人优先招募榜) 与 [CONTRIBUTING-WORKBENCH.md](CONTRIBUTING-WORKBENCH.md)。
+> 一口气看完全部还能领什么。总池 **274 项 = 67 NCCN + 207 罕见病（第一批 121 + 第二批 86）**，另有三条**跨病种模块线**（TOP10 慢病 / 并发症 / 急症）。下表为 2026-11-21 快照；认领状态以本文件各段原行为准。领取前对照 [§〇 优先招募榜](#〇现在最缺人优先招募榜) 与 [CONTRIBUTING-WORKBENCH.md](CONTRIBUTING-WORKBENCH.md)。
 >
 > **领取三步**：① 在下方选中条目 → ② 按「病种认领」模板提 Issue（分级判定卡 + 差异化矩阵 ≥3 条）→ ③ 评论 /claim 等 `claimed` 标签，按 [NIGHT-SHIFT-FULLSTACK](prompts/NIGHT-SHIFT-FULLSTACK.md) 基准提示词开工。
 
@@ -211,6 +211,22 @@
 | 并发症线 | 消化道出血（[#87](https://github.com/xyb-openharness-dsh-plugins/.github/issues/87)，gastrointestinal-bleeding-workbench，试点·首项）· 静脉血栓栓塞（[#180](https://github.com/xyb-openharness-dsh-plugins/.github/issues/180)，[vte-workbench](https://github.com/xyb-openharness-dsh-plugins/vte-workbench) 🔵 v0.1.0）· 粒缺伴发热（fn-workbench 🔵 v0.1.0）· 脓毒症（sepsis-workbench 🔵 v0.1.0）· 急性肾损伤（aki-workbench 🔵 v0.1.0）· 消化道穿孔（[#183](https://github.com/xyb-openharness-dsh-plugins/.github/issues/183)，[gi-perforation-workbench](https://github.com/xyb-openharness-dsh-plugins/gi-perforation-workbench) 🔵 v0.1.0）· 谵妄（[#184](https://github.com/xyb-openharness-dsh-plugins/.github/issues/184)，[delirium-workbench](https://github.com/xyb-openharness-dsh-plugins/delirium-workbench) 🔵 v0.1.0）· 疼痛危象（[#185](https://github.com/xyb-openharness-dsh-plugins/.github/issues/185)，[pain-crisis-workbench](https://github.com/xyb-openharness-dsh-plugins/pain-crisis-workbench) 🔵 v0.1.0）· 恶病质（[#186](https://github.com/xyb-openharness-dsh-plugins/.github/issues/186)，[cachexia-workbench](https://github.com/xyb-openharness-dsh-plugins/cachexia-workbench) 🔵 v0.1.0）· 黄疸/胆道梗阻（[#187](https://github.com/xyb-openharness-dsh-plugins/.github/issues/187)，[biliary-obstruction-workbench](https://github.com/xyb-openharness-dsh-plugins/biliary-obstruction-workbench) 🔵 v0.1.0）· 肿瘤溶解综合征（[#189](https://github.com/xyb-openharness-dsh-plugins/.github/issues/189)，[tls-workbench](https://github.com/xyb-openharness-dsh-plugins/tls-workbench) 🔵 v0.1.0）· 免疫治疗不良反应 irAE（[#190](https://github.com/xyb-openharness-dsh-plugins/.github/issues/190)，[irae-workbench](https://github.com/xyb-openharness-dsh-plugins/irae-workbench) 🔵 v0.1.0）· 恶性高钙血症（[#191](https://github.com/xyb-openharness-dsh-plugins/.github/issues/191)，[hypercalcemia-workbench](https://github.com/xyb-openharness-dsh-plugins/hypercalcemia-workbench) 🔵 v0.1.0）· 心包填塞（[#192](https://github.com/xyb-openharness-dsh-plugins/.github/issues/192)，[cardiac-tamponade-workbench](https://github.com/xyb-openharness-dsh-plugins/cardiac-tamponade-workbench) 🔵 v0.1.0）· 严重过敏与输注反应（[#193](https://github.com/xyb-openharness-dsh-plugins/.github/issues/193)，[infusion-reaction-workbench](https://github.com/xyb-openharness-dsh-plugins/infusion-reaction-workbench) 🔵 v0.1.0）· 癫痫持续状态（[#194](https://github.com/xyb-openharness-dsh-plugins/.github/issues/194)，[status-epilepticus-workbench](https://github.com/xyb-openharness-dsh-plugins/status-epilepticus-workbench) 🔵 v0.1.0） | 并发症登记册（CX-001..CX-014F）独立条目已全部覆盖交付 |
 | 急症线 | 未开线 | 整线待定义（ARCHITECTURE 模块图已预留急症场景位） |
 | 跨病种工具 | 癌症政策工具（[#88](https://github.com/xyb-openharness-dsh-plugins/.github/issues/88)，cancer-policy-workbench v0.2.1） | 更多政策 / 费用 / 医保类工具按需求提 Issue |
+
+
+### F. 第一批罕见病目录（2018 年 · 121 种，5 项已覆盖 + 净增 116 项待认领）
+
+> 2026-12-06 扩容纳入国家卫健委等部门《第一批罕见病目录》（2018 年，121 种）。核对既有仓库后，`#16 Castleman病`、`#26 Erdheim-Chester病`、`#60 朗格汉斯组织细胞增生症`、`#96 原发性轻链型淀粉样变`、`#114 结节性硬化症`（`xfb-workbench`）等 **5 项**已由既有工作台覆盖，净增 **116 项全新待开发工作台**（均走模式 A · 全新净起盘）。完整 207 种全表见 [docs/rare-diseases-207.md](docs/rare-diseases-207.md)，明细见下方 [§2.5](#25-第一批罕见病目录2018-年--121-种5-项已覆盖--116-项待认领)。
+
+| 207 种罕见病专科分布（Top 5 + 其余 9 专科） | 第一批（2018） | 第二批（2023） | 合计（种） | 占比 |
+| --- | ---: | ---: | ---: | ---: |
+| **内分泌与遗传代谢病** | 44 | 8 | 52 | 25.1% |
+| **神经系统与神经肌肉疾病** | 23 | 10 | 33 | 15.9% |
+| **血液与造血系统疾病** | 11 | 12 | 23 | 11.1% |
+| **肿瘤与罕见实体瘤** | 1 | 18 | 19 | 9.2% |
+| **风湿免疫与自身炎症性疾病** | 8 | 9 | 17 | 8.2% |
+| 其余 9 个专科/系统合计 | 34 | 29 | 63 | 30.4% |
+
+**优先邀约批次建议（高信息差 / 病友组织成熟）**：肌萎缩侧索硬化（ALS）、脊髓性肌萎缩症（SMA）、血友病、全身型重症肌无力、多发性硬化、视神经脊髓炎（NMO）、法布雷病、戈谢病、苯丙酮尿症（PKU）、黏多糖贮积症（MPS）、肝豆状核变性（Wilson 病）、马凡综合征、成骨不全症（脆骨病）、视网膜母细胞瘤、遗传性大疱性表皮松解症（EB）、肺囊性纤维化（CF）、Dravet 综合征。
 
 > 提示：① R3 儿童线认领主体必须是 👨‍👩‍👧 **患儿家长**；② R1 挂靠项默认不建仓；③ 认领后按「孵化仓与推送」流程建仓推进，**push ≠ 发布**。
 
@@ -363,7 +379,7 @@
 
 ---
 
-## 二、罕见病（86 种，《86 个罕见病病种诊疗指南（2025 年版）》）
+## 二、罕见病（207 种：第一批 2018 年 121 种 + 第二批 2023 年 86 种）
 
 > 页码为该指南目录页，供内容核对时定位；**不复制指南临床内容**，仅作为范围与术语参照。
 > 分三条线：**R1 肿瘤型**（挂靠癌种线，不建仓）· **R2 非肿瘤慢性病型**（FSHD 形态）· **R3 儿童/遗传型**（代记主体 = 家长）。
@@ -484,7 +500,137 @@
 | R1 肿瘤型（挂靠） | 20 | 0 |
 | R2 非肿瘤慢性病型 | 34 | 2 个样板 + 32 个 T1/T2（多数可用同一基线配置化） |
 | R3 儿童/遗传型 | 32 | 1 个样板 + 31 个 T2 |
-| 合计 | **86** | **3 个样板 + 63 个配置化单元** |
+| 第二批（2023 · 86 种）小计 | **86** | **3 个样板 + 63 个配置化单元** |
+| 第一批（2018 · 121 种）小计 | **121** | **5 项已覆盖 + 116 项全新待认领（模式 A）** |
+| **两批罕见病总计** | **207** | **14 个专科/疾病系统全覆盖** |
+
+### 2.5 第一批罕见病目录（2018 年 · 121 种，5 项已覆盖 + 116 项待认领）
+
+> 按国家卫健委等五部门《第一批罕见病目录》（2018 年）1–121 序号完整收录；已由既有工作台直接覆盖的 5 项标记为 🔵，其余 116 项标记为 ⬜ 待认领（模式 A 全新净起盘）。
+
+| # | 中文名 | 英文名 | 主要所属专科/疾病系统 | 建议仓库名 / 覆盖仓 | 状态 | 招募对象 |
+| ---: | --- | --- | --- | --- | --- | --- |
+| 1 | 21-羟化酶缺乏症 | 21-Hydroxylase Deficiency | 内分泌与遗传代谢病 | `21-hydroxylase-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 2 | 白化病 | Albinism | 皮肤与结缔组织疾病 | `albinism-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 3 | Alport综合征 | Alport Syndrome | 肾脏与泌尿系统疾病 | `alport-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 4 | 肌萎缩侧索硬化 | Amyotrophic Lateral Sclerosis | 神经系统与神经肌肉疾病 | `als-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 5 | Angelman氏症候群（天使综合征） | Angelman Syndrome | 多系统综合征与发育异常 | `angelman-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 6 | 精氨酸酶缺乏症 | Arginase Deficiency | 内分泌与遗传代谢病 | `arginase-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 7 | 热纳综合征（窒息性胸腔失养症） | Asphyxiating Thoracic Dystrophy (Jeune Syndrome) | 骨骼与肌肉发育疾病 | `jeune-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 8 | 非典型溶血性尿毒症 | Atypical Hemolytic Uremic Syndrome | 肾脏与泌尿系统疾病 | `ahus-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 9 | 自身免疫性脑炎 | Autoimmune Encephalitis | 神经系统与神经肌肉疾病 | `autoimmune-encephalitis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 10 | 自身免疫性垂体炎 | Autoimmune Hypophysitis | 内分泌与遗传代谢病 | `autoimmune-hypophysitis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 11 | 自身免疫性胰岛素受体病 | Autoimmune Insulin Receptopathy (Type B insulin resistance) | 内分泌与遗传代谢病 | `type-b-insulin-resistance-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 12 | β-酮硫解酶缺乏症 | Beta-ketothiolase Deficiency | 内分泌与遗传代谢病 | `beta-ketothiolase-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 13 | 生物素酶缺乏症 | Biotinidase Deficiency | 内分泌与遗传代谢病 | `biotinidase-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 14 | 心脏离子通道病 | Cardiac Ion Channelopathies | 心血管系统疾病 | `cardiac-ion-channelopathies-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 15 | 原发性肉碱缺乏症 | Carnitine Deficiency | 内分泌与遗传代谢病 | `carnitine-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 16 | Castleman病 | Castleman Disease | 血液与造血系统疾病 | `castleman-workbench` | 🔵 已由 NCCN #29 `castleman-workbench` 覆盖 | 👤🩺📝 补位 |
+| 17 | 腓骨肌萎缩症 | Charcot-Marie-Tooth Disease | 神经系统与神经肌肉疾病 | `cmt-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 18 | 瓜氨酸血症 | Citrullinemia | 内分泌与遗传代谢病 | `citrullinemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 19 | 先天性肾上腺发育不良 | Congenital Adrenal Hypoplasia | 内分泌与遗传代谢病 | `congenital-adrenal-hypoplasia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 20 | 先天性高胰岛素性低血糖血症 | Congenital Hyperinsulinemic Hypoglycemia | 内分泌与遗传代谢病 | `congenital-hyperinsulinemic-hypoglyc-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 21 | 先天性肌无力综合征 | Congenital Myasthenic Syndrome | 神经系统与神经肌肉疾病 | `congenital-myasthenic-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 22 | 先天性肌强直（非营养不良性肌强直综合征） | Congenital Myotonia Syndrome (Non-Dystrophic Myotonia, NDM) | 神经系统与神经肌肉疾病 | `congenital-myotonia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 23 | 先天性脊柱侧弯 | Congenital Scoliosis | 骨骼与肌肉发育疾病 | `congenital-scoliosis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 24 | 冠状动脉扩张病 | Coronary Artery Ectasia | 心血管系统疾病 | `coronary-artery-ectasia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 25 | 先天性纯红细胞再生障碍性贫血 | Diamond-Blackfan Anemia | 血液与造血系统疾病 | `diamond-blackfan-anemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 26 | Erdheim-Chester病 | Erdheim-Chester Disease | 血液与造血系统疾病 | `histiocytic-neoplasms-workbench` | 🔵 已由 NCCN #33 `histiocytic-neoplasms-workbench`（含 ECD）覆盖 | 👤🩺📝 补位 |
+| 27 | 法布雷病 | Fabry Disease | 内分泌与遗传代谢病 | `fabry-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 28 | 家族性地中海热 | Familial Mediterranean Fever | 风湿免疫与自身炎症性疾病 | `fmf-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 29 | 范可尼贫血 | Fanconi Anemia | 血液与造血系统疾病 | `fanconi-anemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 30 | 半乳糖血症 | Galactosemia | 内分泌与遗传代谢病 | `galactosemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 31 | 戈谢病 | Gaucher's Disease | 内分泌与遗传代谢病 | `gaucher-s-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 32 | 全身型重症肌无力 | Generalized Myasthenia Gravis | 神经系统与神经肌肉疾病 | `myasthenia-gravis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 33 | Gitelman综合征 | Gitelman Syndrome | 肾脏与泌尿系统疾病 | `gitelman-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 34 | 戊二酸血症I型 | Glutaric Acidemia Type I | 内分泌与遗传代谢病 | `glutaric-acidemia-1-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 35 | 糖原累积病（I型、Ⅱ型） | Glycogen Storage Disease (Type I, II) | 内分泌与遗传代谢病 | `glycogen-storage-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 36 | 血友病 | Hemophilia | 血液与造血系统疾病 | `hemophilia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 37 | 肝豆状核变性 | Hepatolenticular Degeneration (Wilson Disease) | 消化与肝胆系统疾病 | `wilson-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 38 | 遗传性血管性水肿 | Hereditary Angioedema (HAE) | 风湿免疫与自身炎症性疾病 | `hae-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 39 | 遗传性大疱性表皮松解症 | Hereditary Epidermolysis Bullosa | 皮肤与结缔组织疾病 | `epidermolysis-bullosa-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 40 | 遗传性果糖不耐受症 | Hereditary Fructose Intolerance | 内分泌与遗传代谢病 | `hereditary-fructose-intolerance-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 41 | 遗传性低镁血症 | Hereditary Hypomagnesemia | 肾脏与泌尿系统疾病 | `hereditary-hypomagnesemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 42 | 遗传性多发脑梗死性痴呆 | Hereditary Multi-infarct Dementia (Cerebral Autosomal Dominant Arteriopathy with Subcortical Infarcts and Leukoencephalopathy, CADASIL) | 神经系统与神经肌肉疾病 | `cadasil-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 43 | 遗传性痉挛性截瘫 | Hereditary Spastic Paraplegia | 神经系统与神经肌肉疾病 | `hereditary-spastic-paraplegia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 44 | 全羧化酶合成酶缺乏症 | Holocarboxylase Synthetase Deficiency | 内分泌与遗传代谢病 | `holocarboxylase-synthetase-deficienc-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 45 | 同型半胱氨酸血症 | Homocysteinemia | 内分泌与遗传代谢病 | `homocysteinemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 46 | 纯合子家族性高胆固醇血症 | Homozygous Hypercholesterolemia | 内分泌与遗传代谢病 | `homozygous-fh-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 47 | 亨廷顿舞蹈病 | Huntington Disease | 神经系统与神经肌肉疾病 | `huntington-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 48 | HHH综合征 | Hyperornithinaemia-Hyperammonaemia-Homocitrullinuria Syndrome | 内分泌与遗传代谢病 | `hhh-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 49 | 高苯丙氨酸血症 | Hyperphenylalaninemia | 内分泌与遗传代谢病 | `hyperphenylalaninemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 50 | 低碱性磷酸酶血症 | Hypophosphatasia | 骨骼与肌肉发育疾病 | `hypophosphatasia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 51 | 低磷性佝偻病 | Hypophosphatemic Rickets | 骨骼与肌肉发育疾病 | `hypophosphatemic-rickets-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 52 | 特发性心肌病 | Idiopathic Cardiomyopathy | 心血管系统疾病 | `idiopathic-cardiomyopathy-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 53 | 特发性低促性腺激素性性腺功能减退症 | Idiopathic Hypogonadotropic Hypogonadism | 内分泌与遗传代谢病 | `ihh-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 54 | 特发性肺动脉高压 | Idiopathic Pulmonary Arterial Hypertension | 心血管系统疾病 | `ipah-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 55 | 特发性肺纤维化 | Idiopathic Pulmonary Fibrosis | 呼吸与胸科疾病 | `ipf-workbench` | ⬜ 待认领（模式 A）（关联参考 `pf-ild-workbench`（进行性纤维化性间质性肺疾病）） | 👤🩺📝💻 |
+| 56 | IgG4相关性疾病 | IgG4 related Disease | 风湿免疫与自身炎症性疾病 | `igg4-rd-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 57 | 先天性胆汁酸合成障碍 | Inborn Errors of Bile Acid Synthesis | 消化与肝胆系统疾病 | `inborn-errors-of-bile-acid-synthesis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 58 | 异戊酸血症 | Isovaleric Acidemia | 内分泌与遗传代谢病 | `isovaleric-acidemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 59 | 卡尔曼综合征 | Kallmann Syndrome | 内分泌与遗传代谢病 | `kallmann-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 60 | 朗格汉斯组织细胞增生症 | Langerhans Cell Histiocytosis | 血液与造血系统疾病 | `histiocytic-neoplasms-workbench` | 🔵 已由 NCCN #33 `histiocytic-neoplasms-workbench`（含 LCH）覆盖 | 👤🩺📝 补位 |
+| 61 | 莱伦氏综合征 | Laron Syndrome | 内分泌与遗传代谢病 | `laron-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 62 | Leber遗传性视神经病变 | Leber Hereditary Optic Neuropathy | 眼科疾病 | `lhon-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 63 | 长链3-羟酰基辅酶A脱氢酶缺乏症 | Long Chain 3-hydroxyacyl-CoA Dehydrogenase Deficiency | 内分泌与遗传代谢病 | `lchad-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 64 | 淋巴管肌瘤病 | Lymphangioleiomyomatosis (LAM) | 呼吸与胸科疾病 | `lam-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 65 | 赖氨酸尿蛋白不耐受症 | Lysinuric Protein Intolerance | 内分泌与遗传代谢病 | `lysinuric-protein-intolerance-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 66 | 溶酶体酸性脂肪酶缺乏症 | Lysosomal Acid Lipase Deficiency | 内分泌与遗传代谢病 | `lysosomal-acid-lipase-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 67 | 枫糖尿症 | Maple Syrup Urine Disease | 内分泌与遗传代谢病 | `maple-syrup-urine-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 68 | 马凡综合征 | Marfan Syndrome | 皮肤与结缔组织疾病 | `marfan-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 69 | McCune-Albright综合征 | McCune-Albright Syndrome | 骨骼与肌肉发育疾病 | `mccune-albright-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 70 | 中链酰基辅酶A脱氢酶缺乏症 | Medium Chain Acyl-CoA Dehydrogenase Deficiency | 内分泌与遗传代谢病 | `mcadd-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 71 | 甲基丙二酸血症 | Methylmalonic Acidemia | 内分泌与遗传代谢病 | `mma-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 72 | 线粒体脑肌病 | Mitochondrial Encephalomyopathy | 神经系统与神经肌肉疾病 | `mitochondrial-encephalomyopathy-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 73 | 黏多糖贮积症 | Mucopolysaccharidosis | 内分泌与遗传代谢病 | `mps-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 74 | 多灶性运动神经病 | Multifocal Motor Neuropathy | 神经系统与神经肌肉疾病 | `mmn-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 75 | 多种酰基辅酶A脱氢酶缺乏症 | Multiple Acyl-CoA Dehydrogenase Deficiency | 内分泌与遗传代谢病 | `madd-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 76 | 多发性硬化 | Multiple Sclerosis | 神经系统与神经肌肉疾病 | `multiple-sclerosis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 77 | 多系统萎缩 | Multiple System Atrophy | 神经系统与神经肌肉疾病 | `msa-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 78 | 肌强直性营养不良 | Myotonic Dystrophy | 神经系统与神经肌肉疾病 | `myotonic-dystrophy-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 79 | N-乙酰谷氨酸合成酶缺乏症 | N-acetylglutamate Synthase Deficiency | 内分泌与遗传代谢病 | `nags-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 80 | 新生儿糖尿病 | Neonatal Diabetes Mellitus | 内分泌与遗传代谢病 | `neonatal-diabetes-mellitus-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 81 | 视神经脊髓炎 | Neuromyelitis Optica | 神经系统与神经肌肉疾病 | `nmo-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 82 | 尼曼匹克病 | Niemann-Pick Disease | 内分泌与遗传代谢病 | `niemann-pick-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 83 | 非综合征性耳聋 | Non-Syndromic Deafness | 耳鼻喉及其他 | `non-syndromic-deafness-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 84 | Noonan综合征 | Noonan Syndrome | 多系统综合征与发育异常 | `noonan-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 85 | 鸟氨酸氨甲酰基转移酶缺乏症 | Ornithine Transcarbamylase Deficiency | 内分泌与遗传代谢病 | `otc-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 86 | 成骨不全症（脆骨病） | Osteogenesis Imperfecta (Brittle Bone Disease) | 骨骼与肌肉发育疾病 | `osteogenesis-imperfecta-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 87 | 帕金森病（青年型、早发型） | Parkinson Disease (Young-onset, Early-onset) | 神经系统与神经肌肉疾病 | `early-onset-parkinson-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 88 | 阵发性睡眠性血红蛋白尿 | Paroxysmal Nocturnal Hemoglobinuria | 血液与造血系统疾病 | `pnh-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 89 | 黑斑息肉综合征 | Peutz-Jeghers Syndrome | 消化与肝胆系统疾病 | `peutz-jeghers-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 90 | 苯丙酮尿症 | Phenylketonuria | 内分泌与遗传代谢病 | `pku-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 91 | POEMS综合征 | POEMS Syndrome | 血液与造血系统疾病 | `poems-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 92 | 卟啉病 | Porphyria | 内分泌与遗传代谢病 | `porphyria-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 93 | Prader-Willi综合征 | Prader-Willi Syndrome | 多系统综合征与发育异常 | `prader-willi-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 94 | 原发性联合免疫缺陷 | Primary Combined Immune Deficiency | 风湿免疫与自身炎症性疾病 | `primary-combined-immune-deficiency-workbench` | ⬜ 待认领（模式 A）（关联参考 `primary-immunodeficiency-workbench`（原发性免疫缺陷）） | 👤🩺📝💻 |
+| 95 | 原发性遗传性肌张力不全 | Primary Hereditary Dystonia | 神经系统与神经肌肉疾病 | `primary-hereditary-dystonia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 96 | 原发性轻链型淀粉样变 | Primary Light Chain Amyloidosis | 血液与造血系统疾病 | `light-chain-amyloidosis-workbench` | 🔵 已由 NCCN #30 `light-chain-amyloidosis-workbench` 覆盖 | 👤🩺📝 补位 |
+| 97 | 进行性家族性肝内胆汁淤积症 | Progressive Familial Intrahepatic Cholestasis | 消化与肝胆系统疾病 | `pfic-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 98 | 进行性肌营养不良 | Progressive Muscular Dystrophy | 神经系统与神经肌肉疾病 | `dmd-pmd-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 99 | 丙酸血症 | Propionic Acidemia | 内分泌与遗传代谢病 | `propionic-acidemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 100 | 肺泡蛋白沉积症 | Pulmonary Alveolar Proteinosis | 呼吸与胸科疾病 | `pap-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 101 | 肺囊性纤维化 | Pulmonary Cystic Fibrosis | 呼吸与胸科疾病 | `cystic-fibrosis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 102 | 视网膜色素变性 | Retinitis Pigmentosa | 眼科疾病 | `retinitis-pigmentosa-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 103 | 视网膜母细胞瘤 | Retinoblastoma | 肿瘤与罕见实体瘤 | `retinoblastoma-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 104 | 重症先天性粒细胞缺乏症 | Severe Congenital Neutropenia | 血液与造血系统疾病 | `scn-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 105 | 婴儿严重肌阵挛性癫痫（Dravet综合征） | Severe Myoclonic Epilepsy in Infancy (Dravet Syndrome) | 神经系统与神经肌肉疾病 | `dravet-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 106 | 镰刀型细胞贫血病 | Sickle Cell Disease | 血液与造血系统疾病 | `sickle-cell-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 107 | Silver-Russell综合征 | Silver-Russell Syndrome | 多系统综合征与发育异常 | `silver-russell-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 108 | 谷固醇血症 | Sitosterolemia | 内分泌与遗传代谢病 | `sitosterolemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 109 | 脊髓延髓肌萎缩症（肯尼迪病） | Spinal and Bulbar Muscular Atrophy (Kennedy Disease) | 神经系统与神经肌肉疾病 | `kennedy-disease-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 110 | 脊髓性肌萎缩症 | Spinal Muscular Atrophy | 神经系统与神经肌肉疾病 | `sma-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 111 | 脊髓小脑性共济失调 | Spinocerebellar Ataxia | 神经系统与神经肌肉疾病 | `sca-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 112 | 系统性硬化症 | Systemic Sclerosis | 风湿免疫与自身炎症性疾病 | `systemic-sclerosis-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 113 | 四氢生物蝶呤缺乏症 | Tetrahydrobiopterin Deficiency | 内分泌与遗传代谢病 | `bh4-deficiency-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 114 | 结节性硬化症 | Tuberous Sclerosis Complex | 多系统综合征与发育异常 | `xfb-workbench` | 🔵 已由 `@xyb-community/tsc-workbench`（`xfb-workbench` v0.1.0 · #195）覆盖 | 👤🩺📝 补位 |
+| 115 | 原发性酪氨酸血症 | Tyrosinemia | 内分泌与遗传代谢病 | `tyrosinemia-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 116 | 极长链酰基辅酶A脱氢酶缺乏症 | Very Long Chain Acyl-CoA Dehydrogenase Deficiency | 内分泌与遗传代谢病 | `vlcad-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 117 | 威廉姆斯综合征 | Williams Syndrome | 多系统综合征与发育异常 | `williams-syndrome-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 118 | 湿疹血小板减少伴免疫缺陷综合征 | Wiskott-Aldrich Syndrome | 风湿免疫与自身炎症性疾病 | `wiskott-aldrich-workbench` | ⬜ 待认领（模式 A）（关联参考 `primary-immunodeficiency-workbench`（原发性免疫缺陷）） | 👤🩺📝💻 |
+| 119 | X-连锁肾上腺脑白质营养不良 | X-linked Adrenoleukodystrophy | 神经系统与神经肌肉疾病 | `x-ald-workbench` | ⬜ 待认领（模式 A） | 👤🩺📝💻 |
+| 120 | X-连锁无丙种球蛋白血症 | X-linked Agammaglobulinemia | 风湿免疫与自身炎症性疾病 | `xla-workbench` | ⬜ 待认领（模式 A）（关联参考 `primary-immunodeficiency-workbench`（原发性免疫缺陷）） | 👤🩺📝💻 |
+| 121 | X-连锁淋巴增生症 | X-linked Lymphoproliferative Disease | 风湿免疫与自身炎症性疾病 | `xlp-workbench` | ⬜ 待认领（模式 A）（关联参考 `primary-immunodeficiency-workbench`（原发性免疫缺陷）） | 👤🩺📝💻 |
 
 ---
 
@@ -492,7 +638,7 @@
 
 | 口径 | 数量 |
 | --- | --- |
-| 目标池条目 | **153**（67 个 NCCN 癌种条目 + 86 个罕见病） |
+| 目标池条目 | **274**（67 个 NCCN 癌种条目 + 207 个中国官方罕见病［第一批 121 + 第二批 86］） |
 | 去重后需独立设计的单元 | **123**（57 个癌种 + 66 个罕见病；T3 挂靠与 R1 挂靠不建仓） |
 | 其中需要走满配 T0 的 | **15**（每个家族 / 每种形态一个样板） |
 | 当前已启动 | **38 个工作台**（28 个癌种线 + 9 个罕见病 + 1 个跨病种心理支持）；远端 `*-workbench` 仓 **37 个**（2026-10-25 实查 `gh repo list`，其中发作性睡病、重型地中海贫血 2 个为空仓占位待开工），胆道癌 1 个仅本地脚手架 |
@@ -535,4 +681,4 @@
 
 - 本表描述的是**患者信息整理工具**的开发范围，不构成医疗建议。
 - NCCN® 为美国国家综合癌症网络注册商标；本组织与 NCCN 无关联，仅引用其公开目录中的病种名称与版本号。
-- 《86 个罕见病病种诊疗指南（2025 年版）》为国家卫生健康委发布的公开文件，本组织仅引用其病种目录与术语作为范围参照，不复制其临床内容。
+- 《第一批罕见病目录》（2018 年，121 种）、《第二批罕见病目录》（2023 年，86 种）及《86 个罕见病病种诊疗指南（2025 年版）》均为国家卫生健康委等部门发布的公开文件，本组织仅引用其病种目录与术语作为范围参照，不复制其临床内容。
