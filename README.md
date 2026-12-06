@@ -10,7 +10,8 @@
 
 ## 目录说明
 
-- `profile/README.md` —— 组织 Profile 首页（公开展示内容）
+- `profile/README.md` —— **组织 Profile 默认首页（English-first, Chinese-assisted 国际版）**
+- `profile/README.zh-CN.md` —— 组织 Profile 简体中文完整版首页
 - `ARCHITECTURE.md` —— 三层架构、AI 双向、MinerU 链路、AI 写 SQLite 的底层路径
 - `DEVELOPMENT.md` —— 开发与贡献指南（环境、合同、接入能力、测试、发布）
 - `INSTALL.md` —— 安装与验证（市场/命令行、三层验收、排错）

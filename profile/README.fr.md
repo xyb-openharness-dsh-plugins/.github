@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.md">简体中文</a> ·
-  <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.en.md">English</a> ·
+  <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.zh-CN.md">简体中文</a> ·
+  <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.md">English</a> ·
   <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.ja.md">日本語</a> ·
   <b>Français</b> ·
   <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.es.md">Español</a> ·

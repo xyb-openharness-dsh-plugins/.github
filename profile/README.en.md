@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.md">简体中文</a> ·
-  <b>English</b> ·
+  <b>English (Default · 英文优先)</b> ·
+  <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.zh-CN.md">简体中文 (Chinese Assisted)</a> ·
   <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.ja.md">日本語</a> ·
   <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.fr.md">Français</a> ·
   <a href="https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.es.md">Español</a> ·
@@ -30,7 +30,7 @@
 </h3>
 
 <p align="center">
-  <b>🏆 GitHub's largest open-source <code>dsh-workbench</code> project for oncology and rare disease patients &amp; families (157 public workbench repositories)</b>
+  <b>🏆 GitHub's largest open-source <code>dsh-workbench</code> project for oncology and rare disease patients &amp; families (165+ public workbench repositories)</b>
 </p>
 
 <br /><br />
@@ -64,7 +64,7 @@
 > **By the Numbers (Verified GitHub Public Repository Snapshot, 2026-11-28):**
 > 1. **Oncology Patient Care**: Across public repositories on GitHub, projects directly focused on cancer patient care and support remain scarce (`"cancer patient" care` returns only **100** repositories, `"cancer patient" support` only **155**, and Chinese `肿瘤 患者` only **21**), and most are academic models or isolated scripts.
 > 2. **Rare Disease Patient Care**: Patient-facing open-source tools for rare diseases are even rarer (`"rare disease" patient` returns only **128** repositories, `"rare disease" support` only **43**, `"rare disease" care` only **8**, and Chinese `罕见病 患者` only **12**—with patient-facing rare-disease workbenches virtually nonexistent).
-> 3. **Innovation & Scale of This Project**: Within the entire GitHub `"dsh-workbench"` ecosystem (**136** exact-match public repositories), this organization has pioneered a "local-first + unified scaffold + disease-specific differentiation" paradigm, open-sourcing **157** patient workbench repositories covering major cancers, rare diseases, complications, and daily-life support (**153** with versioned code, **97** with published Releases)—making it GitHub's **largest open-source `dsh-workbench` project** for oncology and rare disease patients and their families.
+> 3. **Innovation & Scale of This Project**: Within the entire GitHub `"dsh-workbench"` ecosystem (**136** exact-match public repositories), this organization has pioneered a "local-first + unified scaffold + disease-specific differentiation" paradigm, open-sourcing **165+** patient workbench repositories covering major cancers, rare diseases, complications, and daily-life support (**153** with versioned code, **97** with published Releases)—making it GitHub's **largest open-source `dsh-workbench` project** for oncology and rare disease patients and their families.
 >
 > **Taking the First Step—Co-Creating "Usable + Truly Helpful" Tools with Patients and Volunteers**: This project is **not meant for us to build every workbench alone**. We deeply understand the personalized differences and real-world meaning each disease community requires—and it is precisely those subtle, concrete differences that determine whether a tool is genuinely warm and valuable. What we aim to do is **take the first step**, placing a unified foundation and initial starting points into everyone's hands; we look forward to **volunteers, patient advocacy groups, and patients and families themselves** carrying the torch forward through iteration and refinement—building workbenches that are truly **"usable + genuinely helpful"** and tailored to the lived reality of every disease, standing beside all of us striving to improve treatment and quality of life.
 
@@ -86,6 +86,13 @@
 > Rare diseases and some cancer types not yet covered by the community are still in the skeleton, design, or recruiting stage; published workbenches also vary in maturity.
 > The goal of the initial release is not to ship a finished product, but to give **rare-disease community partners, developers, patient families, and volunteers who understand disease-management workflows and want to build together** a practical stepping stone to improve the product together.
 > Check [PROJECTS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROJECTS.md) and [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) first to confirm each disease's status before choosing to try, claim, or co-build.
+
+
+> [!TIP]
+> **Global Collaboration Mode — English-First, Chinese-Assisted (英文优先 · 中文辅助)**
+> - **For international developers, patients, families, and clinicians**: You can browse, open Issues, and claim diseases/modules directly in **English** (use the [Claim Issue Template](https://github.com/xyb-openharness-dsh-plugins/.github/issues/new?template=01-workbench-claim.yml) and comment `/claim`). **No coding is required** to contribute clinical reviews, lived-experience interviews, or question checklists.
+> - **For Chinese-speaking contributors**: Full Chinese documentation and parallel bilingual tracking remain actively maintained in [简体中文首页 (README.zh-CN.md)](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/profile/README.zh-CN.md), [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md), and [docs/DEVELOPMENT-PROGRESS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/docs/DEVELOPMENT-PROGRESS.md).
+> - **UI Bilingual (EN / ZH) Pilot Track**: We are rolling out in-app English/Chinese switching across three representative tracks—**Oncology** (`gep-net-workbench` · Pilot #1), **Rare Diseases** (`vhl-workbench` · Pilot #2), and **Emergency / Complications** (`sepsis-workbench` · Pilot #3).
 
 ---
 
@@ -354,7 +361,7 @@ We are building "local-first" patient workbenches disease by disease (record org
 
 **274 targets do not mean 274 full from-scratch builds**: tiered by `T0 Family Template / T1 Standard / T2 Templated / T3 Attached / T4 Watchlist` and executed in waves, with a 1–2 week backflow window after each wave to distill lessons into the scaffold. See [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md).
 
-**157 workbench repositories** (as of 2026-11-28: **all public**, of which **153 have versioned code**, **97 have published GitHub Releases**, and **4 are empty/placeholder repos**; versions read directly from each repo's `VERSION` / `package.json`):
+**165+ workbench repositories** (as of 2026-11-28: **all public**, of which **153 have versioned code**, **97 have published GitHub Releases**, and **4 are empty/placeholder repos**; versions read directly from each repo's `VERSION` / `package.json`):
 
 | # | Disease Workbench | Status / Version | Repository | Remarks |
 | --- | --- | --- | --- | --- |
@@ -521,7 +528,7 @@ We are building "local-first" patient workbenches disease by disease (record org
 >
 > 🤝 **Join Us**: Whether you are a developer, clinician/researcher, patient-group volunteer, or writer, you can claim a disease or module. Four commitment tiers (full repo / module / content & interviews / scaffold) are detailed in **[CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)**—start from an Issue template. **No coding is required to contribute**—a real-experience interview or a visit-question checklist is just as needed. All workbenches strictly organize information and never give diagnostic advice.
 >
-> 🔓 **Repository Visibility** (since 2026-11-19): **All 157 workbench repos are now public** (the 8 formerly private repos—traps / testicular / hypoparathyroidism / neuroblastoma / gca / hs / gpp / psc—were made public on 2026-11-19). External contributors can browse code and prototypes directly; collaboration continues via Issue claims and reviews. **Public showcase pages (prototype home screenshots + capability notes) are in [PROJECTS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROJECTS.md)**. For external contributors: **Issue-level claiming and review require no special permissions**, and minimal per-person write access is granted by maintainers when code contribution begins (see [CONTRIBUTING §10.3](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)).
+> 🔓 **Repository Visibility** (since 2026-11-19): **All 165+ workbench repos are now public** (the 8 formerly private repos—traps / testicular / hypoparathyroidism / neuroblastoma / gca / hs / gpp / psc—were made public on 2026-11-19). External contributors can browse code and prototypes directly; collaboration continues via Issue claims and reviews. **Public showcase pages (prototype home screenshots + capability notes) are in [PROJECTS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROJECTS.md)**. For external contributors: **Issue-level claiming and review require no special permissions**, and minimal per-person write access is granted by maintainers when code contribution begins (see [CONTRIBUTING §10.3](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)).
 
 ---
 
