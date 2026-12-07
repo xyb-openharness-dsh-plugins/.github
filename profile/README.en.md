@@ -542,7 +542,7 @@ We are building "local-first" patient workbenches disease by disease (record org
 - **Quick Start**: See [Quick Start](#quick-start) above
 - **Project Gallery** (prototype screenshots & capability notes for the first 14 projects; for the other 140+ created workbenches, see each disease's claim Issue and [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md)): [PROJECTS.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROJECTS.md)
 - **Plugin Development Guide**: See [Plugin Development](#plugin-development) below
-- **Patient Workbench Scaffold**: [xyb-workbench-starter](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter)
+- **Patient Workbench Scaffold**: [xyb-workbench-starter](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter) · **Bilingual UI & English-First Standard**: [42-I18N-BILINGUAL.md](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter/blob/main/docs/42-I18N-BILINGUAL.md)
 - **Patient Workbench Roadmap & Disease Claims**: [ROADMAP.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/ROADMAP.md)
 - **Scale-Up Program Plan** (tiers / waves / seven quality locks): [PROGRAM-PLAN.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/PROGRAM-PLAN.md)
 - **274-Target Pool Tier Table (67 NCCN + 207 Rare Diseases), Recruiting Targets & Claim Status**: [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) (including [§〇 Priority Recruiting List](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#〇现在最缺人优先招募榜))

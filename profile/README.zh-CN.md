@@ -544,6 +544,8 @@ dsh plugin add ./dist/my-workbench-0.1.0.tgz
 | 其余 9 个专科/系统合计 | 34 | 29 | 63 | 30.4% |
 
 > 📋 **完整 207 种全表与 116 项净增待开发邀约清单**：见 [docs/rare-diseases-207.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/docs/rare-diseases-207.md)、[BACKLOG.md §2.5](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md#25-第一批罕见病目录2018-年--121-种5-项已覆盖--116-项待认领) 与 [DEVELOPMENT-PROGRESS.md 第五类](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/docs/DEVELOPMENT-PROGRESS.md)。
+>
+> 🌐 **双语界面与英文优先标准（`rc.71`）**：详见 [xyb-workbench-starter `docs/42-I18N-BILINGUAL.md`](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter/blob/main/docs/42-I18N-BILINGUAL.md)（试点进度：`gep-net-workbench` ✅ / `vhl-workbench` ⏳ / `sepsis-workbench` ⏳）。
 
 > 🤝 **诚邀加入**：无论你是开发者、临床/研究者、病友组织志愿者还是写作者，都可以认领一个病种或一个模块。四种投入档位（整仓 / 模块 / 内容访谈 / 脚手架）见 **[CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)**，从 Issue 模板开始。**不需要写代码也能贡献**——一次真实经历访谈、一份就诊问题清单都在缺。所有工作台只做信息整理，不做诊断建议。
 >

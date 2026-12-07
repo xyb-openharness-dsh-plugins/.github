@@ -4,6 +4,8 @@
 > 1. 本文件 `docs/DEVELOPMENT-PROGRESS.md`（将对应条目移入已交付区并登记版本号、Issue、Release 与装机状态）；
 > 2. `BACKLOG.md`（对应病种状态更新为 `🔵 v0.1.0`）；
 > 3. `profile/README.md`（`## 患者工作台路线图` 总表同步新增/更新条目）。
+>
+> **双语标准源**：[xyb-workbench-starter `docs/42-I18N-BILINGUAL.md`](https://github.com/xyb-openharness-dsh-plugins/xyb-workbench-starter/blob/main/docs/42-I18N-BILINGUAL.md)（`1.10.0-rc.71`），试点进度：`gep-net-workbench` ✅ / `vhl-workbench` ⏳ / `sepsis-workbench` ⏳（三试点完成后再按优先级向急症/并发症线等分批推广，不一次性改存量）。
 
 ---
 
