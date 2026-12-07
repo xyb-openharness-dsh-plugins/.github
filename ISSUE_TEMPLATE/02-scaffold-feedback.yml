@@ -1,36 +1,38 @@
-name: 脚手架反馈 / 经验回流
-description: 把某病种踩到的坑沉淀进 xyb-workbench-starter（路径 D）
-title: "[回流] <一句话主题>"
+name: Scaffold Feedback & Reflow / 脚手架反馈与经验回流
+description: Upstream a reusable fix or pattern from a disease workbench to xyb-workbench-starter (Track D) / 把某病种踩到的坑沉淀进 xyb-workbench-starter（路径 D）
+title: "[Reflow / 回流] <One-line topic / 一句话主题>"
 labels: ["scaffold", "reflow"]
 body:
   - type: markdown
     attributes:
       value: |
+        See [SCAFFOLD-ITERATION.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/SCAFFOLD-ITERATION.md) for promotion rules.
+        **Encountered in 1 workbench -> document in its `docs/LESSONS.md`; reproduced independently in 2+ workbenches -> upstream to `xyb-workbench-starter`.**
         上提门槛见 [SCAFFOLD-ITERATION.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/SCAFFOLD-ITERATION.md)。
         **只有一个病种遇到 → 先写进该病种 `docs/LESSONS.md`；两个病种独立复现 → 才上提脚手架。**
   - type: dropdown
     id: level
     attributes:
-      label: 建议上提档位
+      label: Proposed Promotion Level / 建议上提档位
       options:
-        - L1 项目层（只进该病种 docs/LESSONS.md）
-        - L2 能力层（starter docs / prompts / templates / scripts）
-        - L3 硬约束层（starter AGENTS.md / 检查项 / 冻结合同）
-        - 不确定，请维护者判断
+        - "L1 Project Layer (only in that workbench's docs/LESSONS.md) / L1 项目层（只进该病种 docs/LESSONS.md）"
+        - "L2 Capability Layer (starter docs / prompts / templates / scripts) / L2 能力层（starter docs / prompts / templates / scripts）"
+        - "L3 Hard Constraint Layer (starter AGENTS.md / checks / frozen contracts) / L3 硬约束层（starter AGENTS.md / 检查项 / 冻结合同）"
+        - "Unsure — let maintainers decide / 不确定，请维护者判断"
     validations:
       required: true
   - type: textarea
     id: repro
     attributes:
-      label: 复现与原始错误
-      description: 命令、实际报错、期望行为。日志保留错误附近即可。
+      label: Reproduction & Raw Error / 复现与原始错误
+      description: Command run, actual error output, expected behavior. Keep logs concise around the failure. / 命令、实际报错、期望行为。日志保留错误附近即可。
     validations:
       required: true
   - type: textarea
     id: diseases
     attributes:
-      label: 来源病种（L2/L3 至少 2 个）
-      description: 仓库名 + 版本 + commit。不足 2 个只能停在 L1。
+      label: Source Workbenches (≥ 2 required for L2/L3) / 来源病种（L2/L3 至少 2 个）
+      description: Repo name + version + commit hash. Fewer than 2 stays at L1. / 仓库名 + 版本 + commit。不足 2 个只能停在 L1。
       placeholder: |
         1. xxx-workbench v0.1.0 @ abc1234
         2. yyy-workbench v0.2.1 @ def5678
@@ -39,25 +41,25 @@ body:
   - type: textarea
     id: proposal
     attributes:
-      label: 建议落地形态
-      description: 写成哪份文档 / 哪个提示词 / 哪个模板 / 哪个检查项？为什么它能被自动拦截或复用？
+      label: Proposed Target & Mechanism / 建议落地形态
+      description: Which doc / prompt / template / check should be updated, and why does it prevent recurrence or enable reuse? / 写成哪份文档 / 哪个提示词 / 哪个模板 / 哪个检查项？为什么它能被自动拦截或复用？
     validations:
       required: true
   - type: textarea
     id: verification
     attributes:
-      label: 已做的验证
-      description: 临时目录同配置重新生成 diff、starter 的 npm run check / npm test、真实项目回归结果。
+      label: Verification Performed / 已做的验证
+      description: Fresh temp-dir regeneration diff, starter `npm run check` / `npm test`, and regression results on real workbenches. / 临时目录同配置重新生成 diff、starter 的 npm run check / npm test、真实项目回归结果。
     validations:
       required: false
   - type: checkboxes
     id: confirm
     attributes:
-      label: 确认
+      label: Confirmation / 确认
       options:
-        - label: 没有把病种特有逻辑塞进通用模板
+        - label: No disease-specific logic is leaked into generic templates / 没有把病种特有逻辑塞进通用模板
           required: true
-        - label: 若改变既有行为，已附老项目的迁移说明
+        - label: Migration notes attached if existing behavior changes / 若改变既有行为，已附老项目的迁移说明
           required: false
-        - label: 跑测试/装包前已置空 NODE_OPTIONS
+        - label: Cleared `NODE_OPTIONS` before running tests/packaging / 跑测试/装包前已置空 NODE_OPTIONS
           required: false

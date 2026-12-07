@@ -1,7 +1,4 @@
-name: 病种认领 (/claim)
-
-# 只对本仓库（.github）的 Issue 生效。
-# GitHub 工作流不跨仓库生效：其他仓库需要同样的机器人时，把本文件复制到该仓库的 .github/workflows/ 下。
+name: Disease Workbench Claim (/claim)
 
 on:
   issue_comment:
@@ -12,82 +9,97 @@ permissions:
 
 jobs:
   claim:
-    # 只处理 Issue 评论（PR 评论不处理）；命令必须是 /claim 开头
     if: ${{ !github.event.issue.pull_request && startsWith(github.event.comment.body, '/claim') }}
     runs-on: ubuntu-latest
     steps:
-      - name: 认领处理
+      - name: Assign and mark claimed
         uses: actions/github-script@v7
         with:
           script: |
-            const issue = context.payload.issue;
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
             const user = context.payload.comment.user.login;
-            const labels = issue.labels.map(l => l.name);
-            const repo = context.repo;
+            const issue = context.payload.issue;
+            const labels = (issue.labels || []).map(l => l.name);
 
             if (!labels.includes('claim')) {
               await github.rest.issues.createComment({
-                ...repo,
-                issue_number: issue.number,
-                body: `@${user} 这个 Issue 没有 \`claim\` 标签，看起来不是「病种认领」Issue。请先阅读 [CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)，用「病种认领」模板提一个新的 Issue。`
+                owner,
+                repo,
+                issue_number,
+                body: [
+                  `@${user} This issue does not have the \`claim\` label, so \`/claim\` was not triggered.`,
+                  `Please submit via the **Claim a Disease Workbench** template or ask a maintainer to add the \`claim\` label.`,
+                  ``,
+                  `@${user} 这个 Issue 没有 \`claim\` 标签，未触发认领。请通过「病种认领」模板提交，或请维护者先加 \`claim\` 标签。`
+                ].join('\n')
               });
               return;
             }
 
             if (labels.includes('claimed')) {
-              const owners = (issue.assignees || []).map(a => a.login);
+              const assignees = (issue.assignees || []).map(a => '@' + a.login).join(', ') || '(unassigned / 未指派)';
               await github.rest.issues.createComment({
-                ...repo,
-                issue_number: issue.number,
-                body: `@${user} 这个病种已被认领${owners.length ? '（@' + owners.join(' @') + '）' : ''}。想接手请先在本 Issue 说明你的情况，由维护者协调。`
+                owner,
+                repo,
+                issue_number,
+                body: [
+                  `@${user} This disease workbench is already claimed (current assignees: ${assignees}).`,
+                  `You can collaborate under this issue (module contribution or medical/content review) instead of opening a duplicate claim.`,
+                  ``,
+                  `@${user} 该病种已被认领（当前指派：${assignees}）。你可以在本 Issue 下协作（模块分工或内容核对），无需重复认领。`
+                ].join('\n')
               });
               return;
             }
 
-            // 1) 指派给评论者（已评论过的用户可以被指派；失败不阻塞流程）
-            try {
-              await github.rest.issues.addAssignees({
-                ...repo,
-                issue_number: issue.number,
-                assignees: [user]
-              });
-            } catch (e) {
-              core.warning(`无法指派给 @${user}：${e.message}`);
-            }
+            await github.rest.issues.addAssignees({
+              owner,
+              repo,
+              issue_number,
+              assignees: [user]
+            });
 
-            // 2) 打 claimed 标签（不存在则创建）
             try {
+              await github.rest.issues.getLabel({ owner, repo, name: 'claimed' });
+            } catch {
               await github.rest.issues.createLabel({
-                ...repo,
+                owner,
+                repo,
                 name: 'claimed',
                 color: '0e8a16',
-                description: '病种已被认领'
+                description: 'Disease workbench claimed / 病种已被认领'
               });
-            } catch (e) { /* 已存在 */ }
+            }
+
             await github.rest.issues.addLabels({
-              ...repo,
-              issue_number: issue.number,
+              owner,
+              repo,
+              issue_number,
               labels: ['claimed']
             });
 
-            // 3) 回帖下一步清单
             await github.rest.issues.createComment({
-              ...repo,
-              issue_number: issue.number,
+              owner,
+              repo,
+              issue_number,
               body: [
+                `@${user} Claimed ✅`,
+                ``,
+                `Next steps:`,
+                `1. Wait for maintainers to confirm tier (\`T0 / T1 / T2\`) and wave (see \`CONTRIBUTING-WORKBENCH.md\` §10.2).`,
+                `2. If you haven't filled out the **Differentiation Matrix Draft (≥ 3 items)** yet, please edit the issue description to add it.`,
+                `3. Review the four non-negotiables & Gate 1–3 workflow: \`CONTRIBUTING-WORKBENCH.md\`.`,
+                `4. Follow the English-first bilingual UI standard: \`docs/42-I18N-BILINGUAL.md\` in \`xyb-workbench-starter\`.`,
+                ``,
+                `---`,
+                ``,
                 `@${user} 已认领 ✅`,
-                '',
-                '**接下来按顺序做（详见 [CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)）：**',
-                '',
-                '1. **补全分级判定卡**：Issue 里没答全的项补齐；没有数据就写「无可靠数据」，不要猜。',
-                '2. **等维护者 triage**：确认级别（T0/T1/T2）与波次，并确定工作方式（见下）。',
-                '3. **调研与需求**：从「患者一周的真实生活」出发，产出 `USER-RESEARCH.md` 与 `BRIEF.md`。',
-                '4. **差异化矩阵**：≥3 条「场景 → 功能 → 验收」，这是开工准入；换名复用会被打回。',
-                '',
-                '**工作方式（详见贡献手册）：**',
-                '- **内部授权成员**：按病种一病一仓，由有权限成员建仓，按需授予单仓写权限。',
-                '- **新加入的外部开发者**：Fork 公开 `workbench-incubator`，在 `workbenches/<disease-slug>/` 下开发并提 PR，无需组织仓库权限。孵化通过后再考虑拆成独立病种仓。',
-                '',
-                '> 认领不会自动授予组织权限；内部独立仓与外部孵化是两条协作路径。'
+                ``,
+                `下一步：`,
+                `1. 等待维护者确认级别（\`T0 / T1 / T2\`）与波次（见 \`CONTRIBUTING-WORKBENCH.md\` §10.2）。`,
+                `2. 如尚未补充**差异化矩阵草案（≥ 3 条）**，请在本 Issue 主楼补充。`,
+                `3. 阅览四条不可让步与 G1–G3 闸口流程：\`CONTRIBUTING-WORKBENCH.md\`。`,
+                `4. 遵循英文优先双语界面标准：\`xyb-workbench-starter\` 中的 \`docs/42-I18N-BILINGUAL.md\`。`
               ].join('\n')
             });

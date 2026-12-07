@@ -1,96 +1,95 @@
-name: 病种认领
-description: 认领一个癌种或罕见病工作台（路径 A）
-title: "[认领] <病种名>"
+name: Claim a Disease Workbench / 病种认领
+description: Claim a cancer, rare disease, or acute complication workbench (Track A) / 认领一个癌种、罕见病或急症工作台（路径 A）
+title: "[Claim / 认领] <Disease / 病种名>"
 labels: ["claim", "triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        提交前请先读 [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) 确认该病种尚未被认领，并读 [CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)。
-        **不确定能领什么？** 见 BACKLOG §4.1 三种投入方式——最低门槛是「内容 / 访谈认领」，不需要写代码，两小时的一次访谈也算贡献。
-        **提交后在本 Issue 下评论 `/claim` 完成领取**（机器人会自动指派并打 `claimed` 标签，外部贡献者同样可用）。
-        我们只做**信息整理与就诊准备**，不做诊断、不做治疗建议。
+        Read [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) and [CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md) first.
+        Once submitted, comment `/claim` below to trigger the bot to assign the issue to you.
+        请先阅读 [BACKLOG.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/BACKLOG.md) 与 [CONTRIBUTING-WORKBENCH.md](https://github.com/xyb-openharness-dsh-plugins/.github/blob/main/CONTRIBUTING-WORKBENCH.md)。
+        提交后，在 Issue 下评论 `/claim` 即可触发机器人指派给你。
   - type: input
     id: disease
     attributes:
-      label: 想认领的病种
-      description: 若来自 NCCN 目录或《86 个罕见病病种诊疗指南（2025 年版）》，请写标准名称（可附目录编号）
-      placeholder: 例如：肝细胞癌（NCCN）／肢端肥大症（罕见病 #3）
+      label: Disease Name & Repo Slug / 病种名称与建议仓库名
+      description: Standard English + Chinese name, plus proposed `<name>-workbench` repo slug / 规范英文 + 中文病种名 + 建议的 `<name>-workbench` 仓库名
+      placeholder: "e.g., Acromegaly / 肢端肥大症 (`acromegaly-workbench`)"
     validations:
       required: true
   - type: textarea
     id: relation
     attributes:
-      label: 你与该病种的关联
-      description: 患者本人 / 家属照护者 / 临床或研究专业 / 病友组织志愿者 / 开发者 / 其他。不需要提供任何可识别的个人信息。
+      label: Catalog Tier & Backlog Match / 所属目录级别与目标池对照
+      description: |
+        Which catalog in BACKLOG.md does it belong to? (Major Cancer / China 207 Rare Diseases [docs/rare-diseases-207.md: Batch 1 2018 (121) + Batch 2 2023 (86)] / Acute Complication / New). Or is it an existing subtype module?
+        对应 BACKLOG.md 中的哪一类？（主要癌种 / 《中国罕见病目录（207 种）》（见 docs/rare-diseases-207.md：第一批 2018 121 种 + 第二批 2023 86 种）/ 肿瘤急症 / 新增）还是已有大病种下的分型包？
     validations:
       required: true
   - type: textarea
     id: grading
     attributes:
-      label: 分级判定卡（PROGRAM-PLAN §3）
-      description: 逐项回答，不知道就写"无可靠数据"，不要猜。
-      value: |
-        1. 中国年新发/患病规模：高 / 中 / 低 / 无可靠数据
-        2. 可触达的病友组织或真实患者叙述来源：
-        3. 当前版本的中文诊疗规范（罕见病优先《86 个罕见病病种诊疗指南（2025 年版）》）：
-        4. 随访资料是否天然结构化（周期性化验/影像/评分量表）：
-        5. 与该家族已有样板的差异点（≥3 条）：
-        6. 可投入的时间与合作方式：
+      label: Tiering Assessment (T0 / T1 / T2) / 分级判定卡
+      description: "Answer three questions: (1) Are patient pathways and clinical monitoring fundamentally different from existing workbenches? (2) Does it need custom data schema / parsers / workflows? (3) Can ≥ 3 disease-specific differentials be listed? (See PROGRAM-PLAN.md §2) / 回答三题：① 患者旅程和监护主线是否根本不同？② 是否需要独立的数据模型 / 解析器 / 流程？③ 能否列出 ≥ 3 条特有差异？（见 PROGRAM-PLAN.md §2）"
+      placeholder: |
+        1. Pathway difference / 旅程差异: ...
+        2. Dedicated data model or parser / 独立数据模型或解析器: ...
+        3. ≥ 3 specific differentials / ≥ 3 条特有差异: ...
+        Proposed tier / 自判级别: T0 / T1 / T2
     validations:
       required: true
   - type: textarea
     id: diff
     attributes:
-      label: 差异化矩阵草案（防换名复用，至少 3 条）
-      description: 每条写清「场景 → 功能 → 怎么验收」。写不出来说明还没到开工的时候，可以先开"需求讨论"类 Issue。
+      label: Differentiation Matrix Draft (≥ 3 items) / 差异化矩阵草案（至少 3 条）
+      description: "Map each item as `Scenario S -> Feature F -> Acceptance A`. Re-skinning an existing workbench will be rejected. / 按 `场景 S → 功能 F → 验收 A` 写。只改名字和配色会被打回。"
       placeholder: |
-        1. 场景：… → 功能：… → 验收：…
-        2. …
-        3. …
+        1. S1 ... -> F1 ... -> A1 ...
+        2. S2 ... -> F2 ... -> A2 ...
+        3. S3 ... -> F3 ... -> A3 ...
     validations:
       required: true
   - type: dropdown
     id: mode
     attributes:
-      label: 投入方式（BACKLOG §4.1）
-      description: 选最贴近你实际情况的一档；随时可以升级，不能降级到"只围观"。
+      label: Commitment Tier / 投入档位
       options:
-        - ① 整仓认领（T0/T1）：走完 G1→G2→G3→实现→V1/V2/V3，需要长期投入或小团队
-        - ② 模块认领（T2/T3 挂靠）：做一个差异化模块或分型包，单人可完成，不建仓
-        - ③ 内容 / 访谈认领：场景访谈、就诊问题清单、术语表、医学核对，不需要写代码
+        - "① Full Workbench (Complete G1->G2->G3->Implementation->V1/V2/V3) / 整仓认领（走完 G1→G2→G3→实现→V1/V2/V3）"
+        - "② Single Module / Subtype Package (Merge into a host workbench) / 模块认领（只做一个差异化模块/分型包，进宿主仓）"
+        - "③ Content / Patient Interview / Medical Review (No code required) / 内容与访谈（不写代码，只做访谈/术语/核对）"
     validations:
       required: true
   - type: checkboxes
     id: roles
     attributes:
-      label: 我能提供的角色（可多选，对应 BACKLOG「招募对象」列）
+      label: Roles You Can Cover / 你能投入的角色
       options:
-        - label: "👤 患者 / 家属：真实经历与场景排序"
-        - label: "👨‍👩‍👧 患儿家长（儿童与遗传线的代记主体）"
-        - label: "🩺 临床 / 科研 / 药学 / 护理：医学内容核对与红线把关"
-        - label: "💻 开发：差异化模块实现"
-        - label: "📝 内容 / 医学写作：资料整理、问题清单、术语表"
-        - label: "🤝 病友组织 / 社群运营：需求征集、用户测试、分发"
+        - label: "👤 Patient / Caregiver (lived experience & interviews) / 患者/家属（真实经历与访谈）"
+        - label: "🩺 Clinician / Nurse / Pharmacist (terminology & pathway review) / 临床/医护/药师（术语与流程校对）"
+        - label: "💻 Developer (frontend / backend / parser / tests) / 开发者（前端/后端/解析/测试）"
+        - label: "📝 Content / Medical Writer (metric dictionary & plain-language guides) / 内容与医学核对（指标字典/通俗解释）"
+        - label: "🎨 UI / UX Prototype & Accessibility / 原型与界面设计"
+        - label: "🧪 QA / Real-device Verification / 测试与真机验证"
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: 为什么这个病种现在需要（可选，但会加快分级）
-      description: 从三个维度各写一句就够：① 帮扶人群规模（十万级/万级/千级/罕见）② 信息差（患者拿到的信息与实际决策复杂度落差）③ 危重与时间压力（生存期越短、决策窗越窄，信息整理的需求越迫切）。不确定就写"无可靠数据"，不要猜。
+      label: Background & Timeline (Optional) / 背景与计划节奏（可选）
+      description: Related clinical/technical experience, target start date, and expected Gate 1 milestone / 相关经验、计划启动时间、预计何时完成 G1 需求确认。
     validations:
       required: false
   - type: checkboxes
     id: redline
     attributes:
-      label: 四条不可让步
+      label: Four Non-Negotiables / 四条不可让步确认
       options:
-        - label: 不做诊断与处置建议，不写"建议治疗/可能复发/可以停药/无需就医/治愈率"
+        - label: No diagnosis, treatment recommendation, or efficacy judgment / 不做诊断、治疗建议、疗效判断
           required: true
-        - label: 患者数据本机优先，不引入静默上传
+        - label: No silent upload of patient data; external calls must disclose payload / 不静默上传患者资料；外部调用明示发送内容
           required: true
-        - label: 医学内容标注来源与版本，未核实项写「未核实」，不用相邻疾病外推
+        - label: Unverified AI candidates never enter the fact layer / 未核对候选不进事实层；AI 不直接写库
           required: true
-        - label: 不复制指南临床内容，只引用病种名称与版本号作为范围参照
+        - label: No real patient PII, API keys, or local paths in repo/issues/screenshots / 不把真实患者信息、API Key、本机路径写进仓库/Issue/截图
           required: true
