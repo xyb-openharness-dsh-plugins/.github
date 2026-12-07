@@ -34,8 +34,8 @@
 - **新加入的外部开发者**：先在公开孵化仓库 `workbench-incubator` Fork 开发并提 PR，不需要组织建仓权或病种仓库写权限。孵化仓库建立前，可先在认领 Issue 中完成需求讨论和原型准备。
 - **孵化项目晋级**：通过需求、差异化和工程检查后，再由维护者择机拆分为独立病种仓；孵化不承诺自动拆仓。
 - **双模式领取开发**：
-  - **模式 A（0 仓全新净起盘 M0–M7）**：针对 `docs/DEVELOPMENT-PROGRESS.md` 第一、二类（0 Issue + 0 仓库），先跑 `check-claim-guard.mjs` 查重，再提 Issue `/claim`、建私有仓、`init.mjs` 净起盘走完 M0–M7。
-  - **模式 B（既有 Issue / 远端 M0–M2 孵化仓接管续建 M3–M7）**：针对第三类（已有认领 Issue 但未建仓）及第四类（13 个 R3 远端 M0–M2 私有孵化仓——非空仓，已有原型但缺 SQLite、服务端与装机），不新建重复 Issue，直接关联原 Issue 并 `git clone` 续建至 M7、发布 `v0.1.0` 并装入 DSH Desktop。
+  - **模式 A（0 仓全新净起盘 M0–M7）**：针对 `docs/DEVELOPMENT-PROGRESS.md` 第一、二类（0 Issue + 0 仓库），先跑 `check-claim-guard.mjs` 查重，再提 Issue `/claim`、建公开仓（public）、`init.mjs` 净起盘走完 M0–M7。
+  - **模式 B（既有 Issue / 远端 M0–M2 孵化仓接管续建 M3–M7）**：针对第三类（已有认领 Issue 但未建仓）及第四类（13 个 R3 远端 M0–M2 公开孵化仓（public）——非空仓，已有原型但缺 SQLite、服务端与装机），不新建重复 Issue，直接关联原 Issue 并 `git clone` 续建至 M7、发布 `v0.1.0` 并装入 DSH Desktop。
 - **进度同步纪律（提交一个更新一次）**：每交付 1 个工作台（或完成一组 2 个并行交付），必须在同一收口步骤同步更新 `BACKLOG.md`、`docs/DEVELOPMENT-PROGRESS.md` 与 `profile/README.md` 并 commit + push。
 
 认领步骤、开发目录约定和验收门槛见 [CONTRIBUTING-WORKBENCH.md](CONTRIBUTING-WORKBENCH.md)。
