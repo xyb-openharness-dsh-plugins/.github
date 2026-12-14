@@ -713,25 +713,25 @@ This organization recommends/defaults to the **MIT** license; historical reposit
 ---
 
 <!-- CONTRIBUTORS:START -->
-## 🌟 Galaxy of Contributors · Sparks Into a Torch
+## 🌟 星河贡献者 · 微光成炬
 
-*Every contributor is a beam of light illuminating a patient's journey*
+*每一位贡献者，都是照亮患者旅途的一束光*
 
-<table border="0" cellspacing="0" cellpadding="12" width="100%"><tr><td align="center" width="20%"><b>24</b><br/><sub>Merged PRs</sub></td><td align="center" width="20%"><b>5</b><br/><sub>Contributors</sub></td><td align="center" width="20%"><b>160</b><br/><sub>Public Repos</sub></td><td align="center" width="20%"><b>2.1k</b><br/><sub>Commits</sub></td><td align="center" width="20%"><b>6523.5k</b><br/><sub>Lines Changed</sub></td></tr></table>
+<table border="0" cellspacing="0" cellpadding="12" width="100%"><tr><td align="center" width="20%"><b>5</b><br/><sub>个组织成员账号</sub></td><td align="center" width="20%"><b>7</b><br/><sub>位贡献者</sub></td><td align="center" width="20%"><b>167</b><br/><sub>个公开仓库</sub></td><td align="center" width="20%"><b>2.2k</b><br/><sub>次提交</sub></td><td align="center" width="20%"><b>6799.5k</b><br/><sub>行代码变更</sub></td></tr></table>
 
 <div align="center">
 
 <table border="0" cellspacing="0" cellpadding="10">
-<tr><td align="center" width="14%"><a href="https://github.com/samqin123" title="samqin123 · 2136 pts · 2079 commits · 19 PRs · 0 reviews"><img src="https://avatars.githubusercontent.com/u/103937568?v=4&amp;s=128" width="64" alt="samqin123"/><br/><sub><b>🥇 samqin123</b></sub></a><br/><sub><code>2136</code></sub></td><td align="center" width="14%"><a href="https://github.com/hhx465453939" title="hhx465453939 · 36 pts · 30 commits · 2 PRs · 0 reviews"><img src="https://avatars.githubusercontent.com/u/32251718?v=4&amp;s=128" width="64" alt="hhx465453939"/><br/><sub><b>🥈 hhx465453939</b></sub></a><br/><sub><code>36</code></sub></td><td align="center" width="14%"><a href="https://github.com/sam123" title="sam123 · 15 pts · 15 commits · 0 PRs · 0 reviews"><img src="https://avatars.githubusercontent.com/u/119663?v=4&amp;s=128" width="64" alt="sam123"/><br/><sub><b>🥉 sam123</b></sub></a><br/><sub><code>15</code></sub></td><td align="center" width="14%"><a href="https://github.com/cinderzhan" title="cinderzhan · 14 pts · 5 commits · 3 PRs · 0 reviews"><img src="https://avatars.githubusercontent.com/u/216988363?v=4&amp;s=128" width="64" alt="cinderzhan"/><br/><sub><b>cinderzhan</b></sub></a><br/><sub><code>14</code></sub></td><td align="center" width="14%"><a href="https://github.com/qinxiaoqiang" title="qinxiaoqiang · 1 pts · 1 commits · 0 PRs · 0 reviews"><img src="https://avatars.githubusercontent.com/u/10845558?v=4&amp;s=128" width="64" alt="qinxiaoqiang"/><br/><sub><b>qinxiaoqiang</b></sub></a><br/><sub><code>1</code></sub></td></tr>
+<tr><td align="center" width="14%"><a href="https://github.com/samqin123" title="samqin123 · 2364 pts · 2165 commits · 19 PRs · 0 reviews · 142 issues"><img src="https://avatars.githubusercontent.com/u/103937568?v=4&amp;s=128" width="64" alt="samqin123"/><br/><sub><b>🥇 samqin123</b></sub></a><br/><sub><code>2364</code></sub></td><td align="center" width="14%"><a href="https://github.com/hhx465453939" title="hhx465453939 · 49 pts · 30 commits · 2 PRs · 0 reviews · 13 issues"><img src="https://avatars.githubusercontent.com/u/32251718?v=4&amp;s=128" width="64" alt="hhx465453939"/><br/><sub><b>🥈 hhx465453939</b></sub></a><br/><sub><code>49</code></sub></td><td align="center" width="14%"><a href="https://github.com/cinderzhan" title="cinderzhan · 17 pts · 5 commits · 3 PRs · 0 reviews · 3 issues"><img src="https://avatars.githubusercontent.com/u/216988363?v=4&amp;s=128" width="64" alt="cinderzhan"/><br/><sub><b>🥉 cinderzhan</b></sub></a><br/><sub><code>17</code></sub></td><td align="center" width="14%"><a href="https://github.com/sam123" title="sam123 · 15 pts · 15 commits · 0 PRs · 0 reviews · 0 issues"><img src="https://avatars.githubusercontent.com/u/119663?v=4&amp;s=128" width="64" alt="sam123"/><br/><sub><b>sam123</b></sub></a><br/><sub><code>15</code></sub></td><td align="center" width="14%"><a href="https://github.com/qinxiaoqiang" title="qinxiaoqiang · 1 pts · 1 commits · 0 PRs · 0 reviews · 0 issues"><img src="https://avatars.githubusercontent.com/u/10845558?v=4&amp;s=128" width="64" alt="qinxiaoqiang"/><br/><sub><b>qinxiaoqiang</b></sub></a><br/><sub><code>1</code></sub></td><td align="center" width="14%"><a href="https://github.com/gjz18342624299-arch" title="gjz18342624299-arch · 1 pts · 0 commits · 0 PRs · 0 reviews · 1 issues"><img src="https://avatars.githubusercontent.com/u/306155311?v=4&amp;s=128" width="64" alt="gjz18342624299-arch"/><br/><sub><b>gjz18342624299-arch</b></sub></a><br/><sub><code>1</code></sub></td><td align="center" width="14%"><a href="https://github.com/Fairy-happy" title="Fairy-happy · 0 pts · 0 commits · 0 PRs · 0 reviews · 0 issues"><img src="https://avatars.githubusercontent.com/u/14865260?v=4&amp;s=128" width="64" alt="Fairy-happy"/><br/><sub><b>Fairy-happy</b></sub></a><br/><sub><code>0</code></sub></td></tr>
 </table>
 
 </div>
 
 <p align="center">
   <sub>
-    <code>Score = commits × 1 + PRs × 3 + reviews × 2</code> &nbsp;·&nbsp; Updated <b>2026-11-28</b>
+    <code>综合分 = commits × 1 + PRs × 3 + reviews × 2 + issues × 1</code> &nbsp;·&nbsp; 数据更新于 <b>2026-12-14</b>
     <br/>
-    <a href="https://github.com/xyb-openharness-dsh-plugins/.github/issues">Contribute</a>
+    <a href="https://github.com/xyb-openharness-dsh-plugins/.github/issues">参与贡献</a>
   </sub>
 </p>
 <!-- CONTRIBUTORS:END -->
